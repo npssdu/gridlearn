@@ -1,21 +1,53 @@
 import 'package:flutter/material.dart';
 
 import '../models/vocabulary.dart';
+import '../plans/learning_progress.dart';
+import '../plans/plan_catalog.dart';
 import '../services/vocabulary_repository.dart';
 import '../state/vocab_controller.dart';
 import '../theme/app_theme.dart';
 import '../widgets/app_background.dart';
 import '../widgets/dialogs.dart';
 import '../widgets/section_card.dart';
+import 'learned_words_view.dart';
 
 /// Qué eligió la persona al salir de "Mis vocabularios".
 enum SavedAction { opened, evaluate }
 
-/// Lista de vocabularios guardados para abrirlos, repasarlos (evaluación) o borrarlos.
+/// Lo que el usuario guardó, en dos apartados distintos:
+///
+/// * **Mis bingos**: vocabularios guardados para abrirlos de nuevo, repasarlos
+///   (evaluación) o borrarlos.
+/// * **Palabras aprendidas**: las palabras de los planes que ya aprendió
+///   (acertadas en una evaluación perfecta). Solo con [progress].
 class SavedVocabulariesScreen extends StatefulWidget {
-  const SavedVocabulariesScreen({super.key, required this.controller});
+  const SavedVocabulariesScreen({
+    super.key,
+    required this.controller,
+    this.progress,
+    this.catalog,
+    this.onDone,
+    this.embedded = false,
+    this.bottomPadding = 0,
+  });
 
   final VocabController controller;
+
+  /// Progreso de los planes: habilita el apartado "Palabras aprendidas".
+  final LearningProgress? progress;
+
+  /// Para pruebas; si es null se carga el catálogo empaquetado.
+  final Future<PlanCatalog>? catalog;
+
+  /// Si se indica, se llama al abrir/evaluar en lugar de cerrar la pantalla
+  /// (cuando va como pestaña dentro de la pantalla principal).
+  final ValueChanged<SavedAction>? onDone;
+
+  /// Sin Scaffold ni botón "volver": va incrustada como pestaña.
+  final bool embedded;
+
+  /// Espacio libre al final de la lista (para la barra flotante).
+  final double bottomPadding;
 
   @override
   State<SavedVocabulariesScreen> createState() => _SavedVocabulariesScreenState();
@@ -24,6 +56,7 @@ class SavedVocabulariesScreen extends StatefulWidget {
 class _SavedVocabulariesScreenState extends State<SavedVocabulariesScreen> {
   late Future<List<VocabularySummary>> _future = widget.controller.listSaved();
   bool _busy = false;
+  bool _showLearned = false;
 
   void _reload() {
     final next = widget.controller.listSaved();
@@ -45,7 +78,13 @@ class _SavedVocabulariesScreenState extends State<SavedVocabulariesScreen> {
       if (controller.id != item.id || controller.hasUnsavedWork) {
         await controller.openSaved(item.id);
       }
-      if (mounted) Navigator.of(context).pop(action);
+      if (!mounted) return;
+      if (widget.onDone != null) {
+        setState(() => _busy = false);
+        widget.onDone!(action);
+      } else {
+        Navigator.of(context).pop(action);
+      }
     } on RepositoryException catch (e) {
       if (mounted) {
         setState(() => _busy = false);
@@ -58,7 +97,8 @@ class _SavedVocabulariesScreenState extends State<SavedVocabulariesScreen> {
     final ok = await confirmDialog(
       context,
       title: 'Eliminar vocabulario',
-      message: '¿Eliminar "${item.displayTitle}" (${item.wordCount} ${item.wordCount == 1 ? 'palabra' : 'palabras'})? '
+      message:
+          '¿Eliminar "${item.displayTitle}" (${item.wordCount} ${item.wordCount == 1 ? 'palabra' : 'palabras'})? '
           'Esta acción no se puede deshacer.',
       confirmLabel: 'Eliminar',
       destructive: true,
@@ -75,8 +115,75 @@ class _SavedVocabulariesScreenState extends State<SavedVocabulariesScreen> {
     }
   }
 
+  Widget _list() {
+    return FutureBuilder<List<VocabularySummary>>(
+      future: _future,
+      builder: (context, snapshot) {
+        if (snapshot.connectionState != ConnectionState.done) {
+          return const Center(child: CircularProgressIndicator());
+        }
+        if (snapshot.hasError) {
+          final error = snapshot.error;
+          return _Message(
+            icon: Icons.error_outline,
+            text: error is RepositoryException ? error.message : 'No se pudieron cargar tus vocabularios.',
+            action: FilledButton(onPressed: _reload, child: const Text('Reintentar')),
+          );
+        }
+        final items = snapshot.data ?? const [];
+        if (items.isEmpty) {
+          return const _Message(
+            icon: Icons.folder_open_outlined,
+            text:
+                'Aún no guardaste ningún bingo.\n'
+                'Arma uno en la grilla y pulsa "Guardar" para repetirlo cuando quieras.',
+          );
+        }
+        return ListView.separated(
+          padding: EdgeInsets.only(bottom: widget.bottomPadding),
+          itemCount: items.length,
+          separatorBuilder: (_, _) => const SizedBox(height: 12),
+          itemBuilder: (context, i) => _SavedTile(
+            item: items[i],
+            isOpen: items[i].id == widget.controller.id,
+            busy: _busy,
+            onOpen: () => _open(items[i], SavedAction.opened),
+            onEvaluate: () => _open(items[i], SavedAction.evaluate),
+            onDelete: () => _delete(items[i]),
+          ),
+        );
+      },
+    );
+  }
+
+  Widget _tabs() {
+    final progress = widget.progress;
+    if (progress == null) return _list();
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        SegmentedButton<bool>(
+          segments: const [
+            ButtonSegment(value: false, icon: Icon(Icons.grid_view_rounded), label: Text('Mis bingos')),
+            ButtonSegment(value: true, icon: Icon(Icons.school_rounded), label: Text('Palabras aprendidas')),
+          ],
+          selected: {_showLearned},
+          showSelectedIcon: false,
+          onSelectionChanged: (s) => setState(() => _showLearned = s.first),
+        ),
+        const SizedBox(height: 12),
+        Expanded(
+          child: _showLearned
+              ? LearnedWordsView(progress: progress, catalog: widget.catalog, bottomPadding: widget.bottomPadding)
+              : _list(),
+        ),
+      ],
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
+    if (widget.embedded) return _tabs();
     return Scaffold(
       body: AppBackground(
         child: SafeArea(
@@ -101,46 +208,7 @@ class _SavedVocabulariesScreenState extends State<SavedVocabulariesScreen> {
                       ],
                     ),
                     const SizedBox(height: 12),
-                    Expanded(
-                      child: FutureBuilder<List<VocabularySummary>>(
-                        future: _future,
-                        builder: (context, snapshot) {
-                          if (snapshot.connectionState != ConnectionState.done) {
-                            return const Center(child: CircularProgressIndicator());
-                          }
-                          if (snapshot.hasError) {
-                            final error = snapshot.error;
-                            return _Message(
-                              icon: Icons.error_outline,
-                              text: error is RepositoryException
-                                  ? error.message
-                                  : 'No se pudieron cargar tus vocabularios.',
-                              action: FilledButton(onPressed: _reload, child: const Text('Reintentar')),
-                            );
-                          }
-                          final items = snapshot.data ?? const [];
-                          if (items.isEmpty) {
-                            return const _Message(
-                              icon: Icons.folder_open_outlined,
-                              text: 'Aún no guardaste ningún vocabulario.\n'
-                                  'Crea uno y pulsa "Guardar" para verlo aquí.',
-                            );
-                          }
-                          return ListView.separated(
-                            itemCount: items.length,
-                            separatorBuilder: (_, _) => const SizedBox(height: 12),
-                            itemBuilder: (context, i) => _SavedTile(
-                              item: items[i],
-                              isOpen: items[i].id == widget.controller.id,
-                              busy: _busy,
-                              onOpen: () => _open(items[i], SavedAction.opened),
-                              onEvaluate: () => _open(items[i], SavedAction.evaluate),
-                              onDelete: () => _delete(items[i]),
-                            ),
-                          );
-                        },
-                      ),
-                    ),
+                    Expanded(child: _tabs()),
                   ],
                 ),
               ),
@@ -200,10 +268,7 @@ class _SavedTile extends StatelessWidget {
                 const SizedBox(width: 8),
                 Container(
                   padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
-                  decoration: BoxDecoration(
-                    color: AppColors.brand100,
-                    borderRadius: BorderRadius.circular(999),
-                  ),
+                  decoration: BoxDecoration(color: AppColors.brand100, borderRadius: BorderRadius.circular(999)),
                   child: const Text(
                     'Abierto',
                     style: TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: AppColors.brand700),
@@ -271,7 +336,11 @@ class _Message extends StatelessWidget {
         children: [
           Icon(icon, size: 40, color: AppColors.slate400),
           const SizedBox(height: 12),
-          Text(text, textAlign: TextAlign.center, style: const TextStyle(color: AppColors.slate600)),
+          Text(
+            text,
+            textAlign: TextAlign.center,
+            style: const TextStyle(color: AppColors.slate600),
+          ),
           if (action != null) ...[const SizedBox(height: 12), action!],
         ],
       ),

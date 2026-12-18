@@ -22,8 +22,10 @@ class BingoView extends StatefulWidget {
     required this.onFinished,
     required this.onExit,
     this.random,
+    this.shape = GridShape.standard,
   });
 
+  final GridShape shape;
   final List<Word> words;
   final ValueChanged<GameResult> onFinished;
   final VoidCallback onExit;
@@ -34,7 +36,7 @@ class BingoView extends StatefulWidget {
 }
 
 class _BingoViewState extends State<BingoView> {
-  late final BingoSession _session = BingoSession(widget.words, random: widget.random);
+  late final BingoSession _session = BingoSession(widget.words, random: widget.random, shape: widget.shape);
   Timer? _end;
   final Map<int, int> _shakes = {};
   int _callShakes = 0;
@@ -95,8 +97,8 @@ class _BingoViewState extends State<BingoView> {
                   shrinkWrap: true,
                   physics: const NeverScrollableScrollPhysics(),
                   itemCount: s.board.length,
-                  gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-                    crossAxisCount: gridColumns,
+                  gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                    crossAxisCount: s.shape.columns,
                     mainAxisSpacing: gap,
                     crossAxisSpacing: gap,
                     mainAxisExtent: 62,

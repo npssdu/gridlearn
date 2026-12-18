@@ -82,6 +82,7 @@ class MatchRound {
       total: pairs.length + mistakes,
       bestStreak: 0,
       missed: pairs.where((w) => _missed.contains(w.id)).toList(),
+      rightIds: {...matched},
       duration: _clock.elapsed,
     );
   }

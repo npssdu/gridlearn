@@ -43,7 +43,7 @@ class SupabaseVocabularyRepository implements VocabularyRepository {
       }
       final rows = await _client
           .from('vocabulary_words')
-          .select('id, english, spanish, phonetic, created_at')
+          .select('id, english, spanish, phonetic, source, created_at')
           .eq('vocabulary_id', id)
           .order('position');
       return Vocabulary(
@@ -57,6 +57,7 @@ class SupabaseVocabularyRepository implements VocabularyRepository {
               english: row['english'] as String,
               spanish: row['spanish'] as String,
               phonetic: row['phonetic'] as String? ?? '',
+              source: row['source'] as String? ?? '',
               createdAt: DateTime.parse(row['created_at'] as String).millisecondsSinceEpoch,
             ),
         ],
@@ -74,7 +75,7 @@ class SupabaseVocabularyRepository implements VocabularyRepository {
           'p_title': vocabulary.title,
           'p_words': [
             for (final w in vocabulary.words)
-              {'english': w.english, 'spanish': w.spanish, 'phonetic': w.phonetic},
+              {'english': w.english, 'spanish': w.spanish, 'phonetic': w.phonetic, 'source': w.source},
           ],
         },
       );

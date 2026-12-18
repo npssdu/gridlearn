@@ -12,6 +12,8 @@ class ResultsView extends StatelessWidget {
     required this.onPlayAgain,
     required this.onMenu,
     this.onReviewMissed,
+    this.learnedCount = 0,
+    this.needsPerfect = false,
   });
 
   final GameResult result;
@@ -20,6 +22,12 @@ class ResultsView extends StatelessWidget {
 
   /// Si hay palabras falladas: empieza una Aventura solo con ellas.
   final VoidCallback? onReviewMissed;
+
+  /// Palabras de los planes que se acaban de marcar como aprendidas.
+  final int learnedCount;
+
+  /// Hay palabras de los planes sin aprender: se explica que hace falta 100 %.
+  final bool needsPerfect;
 
   String get _headline {
     if (result.headline != null) return result.headline!;
@@ -86,6 +94,24 @@ class ResultsView extends StatelessWidget {
                       ],
                     ),
                     const SizedBox(height: 18),
+                    if (learnedCount > 0) ...[
+                      _Note(
+                        icon: Icons.school_rounded,
+                        text: learnedCount == 1
+                            ? '¡Aprendiste 1 palabra! Ya está en Guardados › Palabras aprendidas.'
+                            : '¡Aprendiste $learnedCount palabras! Ya están en Guardados › Palabras aprendidas.',
+                        color: AppColors.teal,
+                      ),
+                      const SizedBox(height: 10),
+                    ] else if (needsPerfect) ...[
+                      const _Note(
+                        icon: Icons.info_outline_rounded,
+                        text: 'Para marcar las palabras como aprendidas necesitas una calificación perfecta. '
+                            'Repasa las falladas o vuelve a intentarlo.',
+                        color: AppColors.orange,
+                      ),
+                      const SizedBox(height: 10),
+                    ],
                     if (missed.isEmpty && result.total >= 3)
                       const _Note(
                         icon: Icons.emoji_events_rounded,

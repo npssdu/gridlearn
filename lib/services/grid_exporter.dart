@@ -1,6 +1,6 @@
-import 'dart:typed_data';
 import 'dart:ui' as ui;
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/widgets.dart';
 import 'package:pdf/pdf.dart';
@@ -24,12 +24,31 @@ class GridCapture {
 /// y se coloca como imagen en la página, así el resultado coincide con lo que
 /// se ve en pantalla.
 class GridExporter {
+  /// true mientras se captura la grilla: los controles que no deben salir en el
+  /// papel (los botones de cada fila) se esconden.
+  static final capturing = ValueNotifier<bool>(false);
+
   /// [pixelRatio] alto para que el texto salga nítido al imprimir.
   static Future<GridCapture> capture(GlobalKey boundaryKey, {double pixelRatio = 4}) async {
-    final boundary = boundaryKey.currentContext?.findRenderObject() as RenderRepaintBoundary?;
-    if (boundary == null) {
+    if (boundaryKey.currentContext == null) {
       throw StateError('La grilla todavía no está lista para exportar.');
     }
+    capturing.value = true;
+    try {
+      // Espera a que la grilla se dibuje sin los botones de las filas (con un
+      // tope, por si no hay fotogramas, como en las pruebas).
+      await WidgetsBinding.instance.endOfFrame.timeout(const Duration(milliseconds: 500), onTimeout: () {});
+      final boundary = boundaryKey.currentContext?.findRenderObject() as RenderRepaintBoundary?;
+      if (boundary == null) {
+        throw StateError('La grilla todavía no está lista para exportar.');
+      }
+      return await _toPng(boundary, pixelRatio);
+    } finally {
+      capturing.value = false;
+    }
+  }
+
+  static Future<GridCapture> _toPng(RenderRepaintBoundary boundary, double pixelRatio) async {
     final image = await boundary.toImage(pixelRatio: pixelRatio);
     try {
       final data = await image.toByteData(format: ui.ImageByteFormat.png);

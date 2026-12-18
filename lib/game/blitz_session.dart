@@ -29,6 +29,7 @@ class BlitzSession {
   late final List<Word> _words;
   final List<Word> _bag = [];
   final Set<String> _missed = {};
+  final Set<String> _right = {};
   String? _lastWordId;
 
   late Duration remaining;
@@ -60,6 +61,7 @@ class BlitzSession {
     answered++;
     if (verdict.isRight) {
       correct++;
+      _right.add(q.word.id);
       score += 10 * multiplier;
       streak++;
       bestStreak = max(bestStreak, streak);
@@ -103,6 +105,7 @@ class BlitzSession {
       total: answered,
       bestStreak: bestStreak,
       missed: _words.where((w) => _missed.contains(w.id)).toList(),
+      rightIds: {..._right},
       duration: duration,
       headline: '¡Tiempo!',
     );

@@ -1,0 +1,187 @@
+# Correcciones a las traducciones del PDF "1000 English words" (1000englishwords.com).
+# Formato: posición (rank) <TAB> traducción corregida <TAB> motivo
+# Además, build_plans.py pasa a minúscula la primera letra de todas las traducciones
+# ("Mira" -> "mira") y quita marcas como "(v)" / "(n)" / "(adj)" de la palabra inglesa.
+1	todo, todos	solo daba "todas"
+10	eso, ello	ampliada
+16	escuela, colegio	ampliada
+18	el, la, los, las	solo daba "la"
+19	este, esta, esto	solo daba "esta"
+20	tú, usted	ampliada
+21	preguntar, pedir	faltaba el sentido principal
+23	poder	daba "pueden" (forma conjugada)
+27	ir	daba "Vamos" (forma conjugada)
+33	abrir, abierto	faltaba el verbo
+34	jugar, tocar	faltaba el sentido principal
+38	empezar, comienzo	faltaba el verbo
+42	en, a	ampliada
+48	ayudar, ayuda	faltaba el verbo
+50	saber, conocer	ampliada
+57	mostrar, espectáculo	daba "show" sin traducir
+62	ser, estar	ampliada
+64	cuidadoso	daba el sustantivo "Cuidado"
+69	su, ella	ampliada
+74	lugar, sitio	ampliada
+75	carretera, camino	quitado el artículo
+76	parar, detener	ampliada
+79	querer	"desear" es menos frecuente
+85	bailar, baile	daba "danza"
+89	su (de él)	ambiguo
+98	ese, eso, que	ampliada
+101	capaz	daba "poder"
+105	cerrar, cerca	faltaba el verbo
+106	sueño, soñar	ampliada
+115	barco	daba "Embarcacion" (sin tilde, poco usual)
+117	sentarse	daba "sentar"
+126	de, desde	ampliada
+140	trabajar, trabajo	faltaba el verbo
+141	cualquier, algún	daba "ninguna" (incorrecto)
+145	venir	daba "ven" (forma conjugada)
+151	vivir	daba "En Vivo" (sentido equivocado)
+156	pequeño	daba la forma femenina
+157	así que, tan	daba solo "entonces"
+160	esperar	daba "Espere" (forma conjugada)
+170	luz, ligero	faltaba el sentido principal
+171	poder (posibilidad), mayo	faltaba el verbo modal
+176	piedra	daba "Roca"
+183	llamar, llamada	faltaba el verbo
+187	explicar	daba "explique" (forma conjugada)
+198	estar de pie	daba solo "estar"
+199	tiempo, hora	ampliada
+201	edad	daba "años"
+206	vestido, vestirse	ampliada
+207	tarde, noche	ampliada
+211	gustar, como	daba "me gusta"
+213	viejo, antiguo	ampliada
+215	recordar	daba "recuerda" (forma conjugada)
+221	también	daba "además"
+227	genial, gran	ampliada
+231	conocer, reunirse	ampliada
+233	bonito	daba la forma femenina
+244	continuar, seguir	ampliada
+257	sol	daba "Dom" (abreviatura de domingo)
+258	decir, contar	ampliada
+259	vista, ver	ampliada
+261	contra	daba "en contra"
+265	caro, costoso	ampliada
+270	salir, dejar	ampliada
+275	volver, regreso	faltaba el verbo
+276	salvar, ahorrar	ampliada
+278	algo	daba "alguna cosa"
+288	sentir	daba el sustantivo "sensación"
+295	registro, récord	daba "grabar" (es sustantivo)
+298	intentar, probar	daba "tratar"
+304	atrapar	daba "captura"
+310	interés, interesar	ampliada
+311	carta, letra	faltaba el sentido principal
+322	pan	daba "pan de molde"
+329	invitar	daba el sustantivo "invitación"
+331	la mayoría, lo más	daba solo "más"
+339	también, demasiado	ampliada
+351	mirar	daba "Mira" (forma conjugada)
+352	deber, tener que	daba "debe" (forma conjugada)
+357	deber (futuro formal)	daba "deberá"
+367	pelear, lucha	ampliada
+371	extrañar, perder	daba "pierda" (forma conjugada)
+382	convertirse, volverse	ampliada
+383	causa, causar	daba "porque"
+389	duro, difícil	ampliada
+395	informe	daba "reporte"
+396	solo, soltero	ampliada
+399	a través de	daba "mediante"
+400	cuál, que	faltaba la tilde
+408	contento	daba "alegre"
+410	solo, justo	ampliada
+421	dirección	daba "habla a" (error)
+433	padre o madre	daba solo "padre"
+434	publicar, correo	daba "enviar"
+448	regalo	sin cambios de sentido
+456	desde, ya que	ampliada
+466	piso, suelo	ampliada
+475	responder, respuesta	ampliada
+478	viajar, viaje	ampliada
+480	mirar, reloj	ampliada
+484	loco	daba la forma femenina
+487	alguna vez	daba "nunca" (sentido opuesto)
+490	imaginar	daba "imagina" (forma conjugada)
+494	jalar, tirar	daba "Halar"
+514	producir	daba "Produce"
+515	quitar, eliminar	ampliada
+527	caer, otoño	faltaba el verbo
+537	seguro	daba "Por supuesto"
+539	habitual	daba "usual"
+547	bien, multa	ampliada
+548	mitad, medio	ampliada
+555	respeto, respetar	quitado el artículo
+556	afilado, agudo	ampliada
+560	-ría (condicional)	daba "haría" (un ejemplo)
+569	revisar, comprobar	daba "cheque"
+570	presentar, introducir	ampliada
+579	girar, turno	ampliada
+580	futuro (auxiliar), voluntad	daba "será"
+588	forma, formar	ampliada
+591	significar	daba "media" (sentido equivocado)
+594	realmente, de verdad	ampliada
+595	montar, paseo	ampliada
+608	vacaciones, día festivo	daba "fiesta"
+619	bienvenido	daba "bienvenidos"
+621	estar de acuerdo	daba "de acuerdo"
+636	tamaño, talla	ampliada
+639	agradecer	daba "gracias"
+640	tiempo, clima	ampliada
+644	abrigo	daba "Saco"
+653	océano	faltaba la tilde
+680	cálido, calentar	ampliada
+685	daño, dañar	ampliada
+696	ciencia	daba "Ciencias"
+697	serio, grave	ampliada
+705	trato, tratar	daba "acuerdo"
+712	aceite, petróleo	ampliada
+723	bolsa, bolso	ampliada
+725	centro	daba "centrar"
+742	barco, bote	ampliada
+754	practicar	daba el sustantivo "práctica"
+759	tocar	daba "toque"
+766	título, grado	daba "la licenciatura"
+770	escuchar	daba "escucha" (forma conjugada)
+771	casarse	daba "casar"
+775	negarse, rechazar	daba "negar"
+778	sabor, probar	daba "gusto"
+779	normalmente	daba "generalmente"
+780	verdura	daba "vegetal"
+788	suave, amable	ampliada
+793	paquete	daba "paquete o empaquetar"
+806	inglés	mayúscula
+809	odiar	daba el sustantivo "odio"
+816	en algún lugar	daba "algun lado" (sin tilde)
+818	estos, estas	ampliada
+824	copia, copiar	ampliada
+826	expresar, exprés	daba "Rápido"
+827	extranjero	daba "exterior"
+830	mentir, mentira	ampliada
+831	mío, mía	ampliada
+836	señal, firmar	ampliada
+841	asustado, con miedo	daba "temeroso"
+843	círculo	faltaba la tilde
+854	ganancia	daba "lucro"
+864	escalar, subir	daba "escalada"
+877	cantar	daba "canta" (forma conjugada)
+881	aventura	daba el plural
+882	aunque	daba "a pesar de que"
+886	dejar caer, gota	daba "soltar"
+891	reír, risa	ampliada
+894	sencillo, llanura	ampliada
+906	gordo, grasa	ampliada
+917	de repente	daba "repentinamente"
+934	demostrar, probar	ampliada
+935	levantar, aumento	ampliada
+938	recto, derecho	ampliada
+949	en cambio, en su lugar	daba "en lugar"
+958	discurso, habla	ampliada
+963	contener	daba "Contiene" (forma conjugada)
+969	cobrar, cargar	ampliada
+971	medicina	daba "medicamento"
+986	cualquiera, tampoco	daba "ya sea"
+991	medir, medida	ampliada
+997	estropear, mimar	ampliada
+998	lugar, mancha	ampliada

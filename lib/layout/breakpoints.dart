@@ -1,8 +1,9 @@
 /// Tamaños de pantalla de la app: móvil, tablet y web/escritorio.
 enum ScreenSize {
-  compact(pagePadding: 12, gridGap: 6, cellHeight: 100, cellTextScale: 0.9),
-  medium(pagePadding: 24, gridGap: 10, cellHeight: 124, cellTextScale: 1.15),
-  expanded(pagePadding: 32, gridGap: 12, cellHeight: 128, cellTextScale: 1.2);
+  // Letras grandes en las casillas: en móvil la escala casi se duplicó (antes 0.9).
+  compact(pagePadding: 10, gridGap: 5, cellHeight: 118, cellTextScale: 1.3),
+  medium(pagePadding: 24, gridGap: 10, cellHeight: 140, cellTextScale: 1.45),
+  expanded(pagePadding: 24, gridGap: 12, cellHeight: 140, cellTextScale: 1.45);
 
   const ScreenSize({
     required this.pagePadding,

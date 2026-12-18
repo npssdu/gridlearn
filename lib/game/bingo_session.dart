@@ -10,15 +10,18 @@ enum TapOutcome { ignored, correct, wrong }
 /// traducción en el cartón (la grilla del vocabulario). Se gana al completar una
 /// fila (o una columna) o todo el cartón. Fallar cuesta una vida.
 class BingoSession {
-  BingoSession(List<Word> words, {Random? random, this.lives = 3})
+  BingoSession(List<Word> words, {Random? random, this.lives = 3, this.shape = GridShape.standard})
       : random = random ?? Random(),
-        board = buildGrid(words),
+        board = buildGrid(words, shape),
         maxLives = lives {
     final occupied = [for (final s in board) if (!s.isPlaceholder) s.index];
     calls = occupied..shuffle(this.random);
   }
 
   final Random random;
+
+  /// Dimensiones del cartón (las mismas que la grilla).
+  final GridShape shape;
   final List<GridSlot> board;
   final int maxLives;
   int lives;
@@ -67,11 +70,11 @@ class BingoSession {
   /// Fila de 5 (o columna de 6) completa y marcada.
   bool _hasLine() {
     bool full(Iterable<int> cells) => cells.every((i) => !board[i].isPlaceholder && marked.contains(i));
-    for (var r = 0; r < gridRows; r++) {
-      if (full([for (var c = 0; c < gridColumns; c++) r * gridColumns + c])) return true;
+    for (var r = 0; r < shape.rows; r++) {
+      if (full([for (var c = 0; c < shape.columns; c++) r * shape.columns + c])) return true;
     }
-    for (var c = 0; c < gridColumns; c++) {
-      if (full([for (var r = 0; r < gridRows; r++) r * gridColumns + c])) return true;
+    for (var c = 0; c < shape.columns; c++) {
+      if (full([for (var r = 0; r < shape.rows; r++) r * shape.columns + c])) return true;
     }
     return false;
   }
@@ -80,12 +83,12 @@ class BingoSession {
   Set<int> get winningCells {
     if (!bingo) return {};
     bool full(List<int> cells) => cells.every((i) => !board[i].isPlaceholder && marked.contains(i));
-    for (var r = 0; r < gridRows; r++) {
-      final cells = [for (var c = 0; c < gridColumns; c++) r * gridColumns + c];
+    for (var r = 0; r < shape.rows; r++) {
+      final cells = [for (var c = 0; c < shape.columns; c++) r * shape.columns + c];
       if (full(cells)) return cells.toSet();
     }
-    for (var c = 0; c < gridColumns; c++) {
-      final cells = [for (var r = 0; r < gridRows; r++) r * gridColumns + c];
+    for (var c = 0; c < shape.columns; c++) {
+      final cells = [for (var r = 0; r < shape.rows; r++) r * shape.columns + c];
       if (full(cells)) return cells.toSet();
     }
     return marked;
@@ -110,6 +113,8 @@ class BingoSession {
             createdAt: 0,
           ),
       ],
+      // En el cartón, el id de cada casilla es el de su palabra.
+      rightIds: {for (final i in marked) board[i].slotId},
       duration: _clock.elapsed,
       won: won,
       headline: won ? '¡BINGO!' : '¡Sin vidas!',

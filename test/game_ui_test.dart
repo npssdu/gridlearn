@@ -71,9 +71,9 @@ Future<void> tapContinue(WidgetTester tester) async {
 
 void main() {
   group('menú', () {
-    testWidgets('muestra los 4 juegos y la cantidad de palabras', (tester) async {
+    testWidgets('muestra los 5 juegos y la cantidad de palabras', (tester) async {
       await pumpShell(tester, vocab);
-      for (final t in ['Aventura', 'Relámpago', 'Parejas', 'Bingo cantado']) {
+      for (final t in ['Bingo', 'Aventura', 'Relámpago', 'Parejas', 'Bingo cantado']) {
         expect(find.text(t), findsOneWidget);
       }
       expect(find.textContaining('3 palabras'), findsOneWidget);

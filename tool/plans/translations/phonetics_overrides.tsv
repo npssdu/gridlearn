@@ -1,0 +1,82 @@
+# Fonética fija (AFI, inglés americano, sin barras) por clave del catálogo o por palabra.
+# Se usa para heterónimos (misma escritura, otra pronunciación según el sentido)
+# y para palabras que no están en CMUdict. La lee tool/plans/phonetics.py.
+abuse	əˈbjus
+address	ˈædrɛs
+appropriate	əˈproʊpriət
+august	ˈɔgəst
+bass-1	beɪs
+bow-1	baʊ
+certificate	sərˈtɪfɪkət
+close-1	kloʊz
+close-2	kloʊs
+console-2	ˈkɑnsoʊl
+content-1	ˈkɑntɛnt
+content-2	kənˈtɛnt
+cryptocurrency	ˈkrɪptoʊˌkərənsi
+delegate	ˈdɛləgət
+deliberate	dɪˈlɪbərət
+desert	ˈdɛzərt
+elaborate	ɪˈlæbərət
+entrance	ˈɛntrəns
+excuse	ɪkˈskjus
+graduate	ˈgrædʒuət
+house	haʊs
+intimate	ˈɪntəmət
+lead-1	lid
+legitimate	ləˈdʒɪtəmət
+live-1	lɪv
+live-2	laɪv
+minute-1	ˈmɪnət
+minute-2	maɪˈnut
+mobile	ˈmoʊbəl
+moderate	ˈmɑdərət
+object	ˈɑbdʒɛkt
+permit	pərˈmɪt
+present	ˈprɛzənt
+produce	prəˈdus
+progress	ˈprɑgrɛs
+project	ˈprɑdʒɛkt
+protest	ˈproʊtɛst
+r-sum	ˈrɛzəˌmeɪ
+read	rid
+rebel	ˈrɛbəl
+record	ˈrɛkərd
+refuse-1	rɪˈfjuz
+research	ˈrisərtʃ
+resume	rɪˈzum
+row-1	roʊ
+separate	ˈsɛpərət
+subject	ˈsʌbdʒɪkt
+survey	ˈsərveɪ
+suspect	səˈspɛkt
+tear-1	tɛr
+tear-2	tɪr
+transfer	trænsˈfər
+transport	trænsˈpɔrt
+update	ʌpˈdeɪt
+upset	ʌpˈsɛt
+use	juz
+used	juzd
+wi-fi	ˈwaɪ ˌfaɪ
+wind-1	wɪnd
+wind-2	waɪnd
+wound	wund
+distractor	dɪˈstræktər
+entrée	ˈɑntreɪ
+externality	ˌɛkstərˈnæləti
+factorial	fækˈtɔriəl
+fundraise	ˈfʌndˌreɪz
+housekeep	ˈhaʊsˌkip
+ordinate	ˈɔrdənət
+postgraduate	ˌpoʊstˈgrædʒuət
+repairperson	rɪˈpɛrˌpərsən
+subprime	ˌsʌbˈpraɪm
+tuple	ˈtupəl
+unauthorize	ʌnˈɔθəˌraɪz
+vend	vɛnd
+used-to	ˈjust tu
+have-to	ˈhæf tu
+ice-cream	ˈaɪs ˌkrim
+e-book	ˈiˌbʊk
+by-law	ˈbaɪˌlɔ

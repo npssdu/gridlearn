@@ -40,6 +40,9 @@ dependencies:
   pdf: ^3.12.0
   supabase_flutter: ^2.18.3
   flutter_svg: ^2.3.0
+  file_picker: ^13.3.3
+  # Para reducir las imágenes propias de las palabras (fijada en dependency_overrides).
+  image: ^4.9.2
 
 dev_dependencies:
   flutter_test:
@@ -66,6 +69,7 @@ flutter:
 
   assets:
     - assets/logo/
+    - assets/plans/catalog.json
 
   # To add assets to your application, add an assets section, like this:
   # assets:

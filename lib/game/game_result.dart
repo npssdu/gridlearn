@@ -4,7 +4,10 @@ enum GameMode {
   adventure(minWords: 1),
   blitz(minWords: 2),
   match(minWords: 3),
-  bingo(minWords: 3);
+  bingo(minWords: 3),
+
+  /// "Bingo": el cartón de la grilla para marcar, mezclar y cantar.
+  cardBingo(minWords: 1);
 
   const GameMode({required this.minWords});
 
@@ -22,9 +25,11 @@ class GameResult {
     required this.total,
     required this.bestStreak,
     this.missed = const [],
+    this.rightIds = const {},
     this.duration,
     this.won = true,
     this.headline,
+    this.graded = true,
   });
 
   final GameMode mode;
@@ -38,6 +43,9 @@ class GameResult {
 
   /// Palabras que costaron trabajo, para repasarlas.
   final List<Word> missed;
+
+  /// Ids de las palabras que se acertaron al menos una vez en la partida.
+  final Set<String> rightIds;
   final Duration? duration;
 
   /// Falso si se acabaron las vidas.
@@ -46,7 +54,13 @@ class GameResult {
   /// Título opcional ("¡BINGO!", "¡Tiempo!").
   final String? headline;
 
+  /// false en el juego libre (Bingo sin palabras cantadas): no se califica.
+  final bool graded;
+
   double get accuracy => total == 0 ? 0 : correct / total;
+
+  /// Calificación máxima: se ganó, sin ningún error y con al menos un acierto.
+  bool get perfect => graded && won && missed.isEmpty && correct == total && rightIds.isNotEmpty;
 }
 
 /// Estrellas según el porcentaje de aciertos.

@@ -17,6 +17,13 @@ class _ModeInfo {
 
 const _modes = [
   _ModeInfo(
+    GameMode.cardBingo,
+    'Bingo',
+    'Tu cartón de la grilla: marca, mezcla y canta palabras. Para jugar solo o en grupo.',
+    Icons.style_rounded,
+    AppColors.periwinkle,
+  ),
+  _ModeInfo(
     GameMode.adventure,
     'Aventura',
     'Cada palabra sube de nivel: elige, ordena las letras y escribe. Las falladas vuelven.',

@@ -6,13 +6,12 @@ import '../state/vocab_controller.dart';
 import '../theme/app_theme.dart';
 import 'dialogs.dart';
 
-/// Título opcional del vocabulario y sus acciones: guardar, abrir los
-/// guardados ("Mis vocabularios") y empezar uno nuevo.
+/// Título opcional del vocabulario y sus acciones: guardar y empezar uno nuevo.
+/// Los vocabularios guardados y los planes están en la navegación principal.
 class VocabularyBar extends StatefulWidget {
-  const VocabularyBar({super.key, required this.controller, required this.onOpenSaved});
+  const VocabularyBar({super.key, required this.controller});
 
   final VocabController controller;
-  final VoidCallback onOpenSaved;
 
   @override
   State<VocabularyBar> createState() => _VocabularyBarState();
@@ -102,12 +101,6 @@ class _VocabularyBarState extends State<VocabularyBar> {
                 backgroundColor: AppColors.brand600,
                 shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(AppRadii.control)),
               ),
-            ),
-            OutlinedButton.icon(
-              onPressed: widget.onOpenSaved,
-              icon: const Icon(Icons.folder_open_outlined, size: 18),
-              label: const Text('Mis vocabularios'),
-              style: _outlined,
             ),
             OutlinedButton.icon(
               onPressed: _startNew,

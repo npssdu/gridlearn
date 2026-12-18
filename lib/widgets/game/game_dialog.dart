@@ -5,11 +5,14 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import '../../game/game_result.dart';
+import '../../logic/grid_builder.dart';
+import '../../game/mastery_tracker.dart';
 import '../../layout/breakpoints.dart';
 import '../../models/word.dart';
 import '../../theme/app_theme.dart';
 import 'adventure_view.dart';
 import 'bingo_view.dart';
+import 'card_bingo_view.dart';
 import 'blitz_view.dart';
 import 'game_menu.dart';
 import 'match_view.dart';
@@ -23,6 +26,8 @@ Future<void> showQuiz(
   List<Word> words,
   ScreenSize size, {
   Random? random,
+  LearnedCallback? onLearned,
+  GridShape shape = GridShape.standard,
 }) {
   final compact = size.isCompact;
   return showGeneralDialog<void>(
@@ -77,6 +82,8 @@ Future<void> showQuiz(
                               words: words,
                               onClose: close,
                               random: random,
+                              onLearned: onLearned,
+                              shape: shape,
                             ),
                           ),
                         ),
@@ -123,6 +130,10 @@ class QuizBackdrop extends StatelessWidget {
 
 enum _Phase { menu, playing, results }
 
+/// Recibe las palabras aprendidas (calificación perfecta) y devuelve cuántas
+/// de ellas venían de un plan (las que se marcan como aprendidas).
+typedef LearnedCallback = int Function(List<Word> words);
+
 /// Controla el recorrido: menú → juego → resultados (→ otra partida).
 class GameShell extends StatefulWidget {
   const GameShell({
@@ -130,11 +141,18 @@ class GameShell extends StatefulWidget {
     required this.words,
     required this.onClose,
     this.random,
+    this.onLearned,
+    this.shape = GridShape.standard,
   });
 
+  /// Dimensiones de la grilla, para el cartón del Bingo cantado.
+  final GridShape shape;
   final List<Word> words;
   final VoidCallback onClose;
   final Random? random;
+
+  /// Se llama cuando el usuario logra la calificación máxima.
+  final LearnedCallback? onLearned;
 
   @override
   State<GameShell> createState() => _GameShellState();
@@ -149,7 +167,18 @@ class _GameShellState extends State<GameShell> {
   /// Cambia en cada partida para crear una vista (y sesión) nueva.
   int _gameId = 0;
 
-  void _start(GameMode mode, {List<Word>? only}) {
+  /// Repasando las falladas de una partida anterior.
+  bool _reviewing = false;
+
+  /// Qué palabras quedan aprendidas (partidas perfectas y repasos).
+  final _mastery = MasteryTracker();
+
+  /// Palabras de los planes aprendidas en la última partida (para la pantalla final).
+  int _learnedCount = 0;
+
+  void _start(GameMode mode, {List<Word>? only, bool review = false}) {
+    _mastery.startRound(review: review);
+    _reviewing = review;
     setState(() {
       _mode = mode;
       _playWords = only ?? widget.words;
@@ -162,6 +191,10 @@ class _GameShellState extends State<GameShell> {
   void _toMenu() => setState(() => _phase = _Phase.menu);
 
   void _finish(GameResult result) {
+    final ids = _mastery.finishRound(result);
+    _learnedCount = ids.isEmpty
+        ? 0
+        : widget.onLearned?.call(widget.words.where((w) => ids.contains(w.id)).toList()) ?? 0;
     setState(() {
       _result = result;
       _phase = _Phase.results;
@@ -186,11 +219,13 @@ class _GameShellState extends State<GameShell> {
         child = ResultsView(
           key: ValueKey('results$_gameId'),
           result: result,
-          onPlayAgain: () => _start(_mode, only: _playWords),
+          onPlayAgain: () => _start(_mode, only: _playWords, review: _reviewing),
           onMenu: _toMenu,
           onReviewMissed: result.missed.isEmpty
               ? null
-              : () => _start(GameMode.adventure, only: result.missed),
+              : () => _start(GameMode.adventure, only: result.missed, review: true),
+          learnedCount: _learnedCount,
+          needsPerfect: result.graded && !result.perfect && _playWords.any((w) => w.fromPlan),
         );
     }
     return AnimatedSwitcher(
@@ -222,9 +257,18 @@ class _GameShellState extends State<GameShell> {
           onExit: _toMenu,
           random: widget.random,
         );
+      case GameMode.cardBingo:
+        return CardBingoView(
+          words: _playWords,
+          shape: widget.shape,
+          onFinished: _finish,
+          onExit: _toMenu,
+          random: widget.random,
+        );
       case GameMode.bingo:
         return BingoView(
           words: _playWords,
+          shape: widget.shape,
           onFinished: _finish,
           onExit: _toMenu,
           random: widget.random,
