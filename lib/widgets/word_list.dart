@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../images/word_images.dart';
 import '../models/word.dart';
 import '../theme/app_theme.dart';
 
@@ -16,11 +17,17 @@ class WordList extends StatelessWidget {
     required this.onDelete,
     this.columns = 1,
     this.scrollable = false,
+    this.images,
+    this.onImage,
   });
 
   final List<Word> words;
   final ValueChanged<Word> onEdit;
   final ValueChanged<Word> onDelete;
+
+  /// Para mostrar la imagen o icono de cada palabra y el botón de imagen propia.
+  final WordImages? images;
+  final ValueChanged<Word>? onImage;
   final int columns;
   final bool scrollable;
 
@@ -56,8 +63,10 @@ class WordList extends StatelessWidget {
               separatorBuilder: (_, _) => const SizedBox(height: 8),
               itemBuilder: (_, i) => _WordTile(
                 word: words[i],
+                images: images,
                 onEdit: () => onEdit(words[i]),
                 onDelete: () => onDelete(words[i]),
+                onImage: onImage == null ? null : () => onImage!(words[i]),
               ),
             ),
           ),
@@ -84,8 +93,10 @@ class WordList extends StatelessWidget {
                     width: width,
                     child: _WordTile(
                       word: word,
+                      images: images,
                       onEdit: () => onEdit(word),
                       onDelete: () => onDelete(word),
+                      onImage: onImage == null ? null : () => onImage!(word),
                     ),
                   ),
               ],
@@ -102,11 +113,15 @@ class _WordTile extends StatelessWidget {
     required this.word,
     required this.onEdit,
     required this.onDelete,
+    this.images,
+    this.onImage,
   });
 
   final Word word;
   final VoidCallback onEdit;
   final VoidCallback onDelete;
+  final WordImages? images;
+  final VoidCallback? onImage;
 
   @override
   Widget build(BuildContext context) {
@@ -118,6 +133,10 @@ class _WordTile extends StatelessWidget {
       ),
       child: Row(
         children: [
+          if (images != null) ...[
+            _Thumb(word: word, images: images!),
+            const SizedBox(width: 10),
+          ],
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -137,6 +156,16 @@ class _WordTile extends StatelessWidget {
               ],
             ),
           ),
+          if (onImage != null)
+            IconButton(
+              onPressed: onImage,
+              tooltip: 'Imagen de la palabra',
+              icon: Icon(
+                images?.hasUserImage(word.english) ?? false ? Icons.image : Icons.add_photo_alternate_outlined,
+                size: 20,
+              ),
+              color: AppColors.slate600,
+            ),
           IconButton(
             onPressed: onEdit,
             tooltip: 'Editar palabra',
@@ -151,6 +180,45 @@ class _WordTile extends StatelessWidget {
           ),
         ],
       ),
+    );
+  }
+}
+
+/// Miniatura: la imagen propia de la palabra o su icono.
+class _Thumb extends StatelessWidget {
+  const _Thumb({required this.word, required this.images});
+
+  final Word word;
+  final WordImages images;
+
+  @override
+  Widget build(BuildContext context) {
+    return ListenableBuilder(
+      listenable: images,
+      builder: (context, _) {
+        final own = images.userImage(word.english);
+        final icon = images.iconFor(word.english, source: word.source);
+        return Container(
+          width: 40,
+          height: 40,
+          alignment: Alignment.center,
+          decoration: BoxDecoration(
+            color: AppColors.slate50,
+            borderRadius: BorderRadius.circular(10),
+          ),
+          child: own != null
+              ? ClipRRect(
+                  borderRadius: BorderRadius.circular(10),
+                  child: Image.memory(own, width: 40, height: 40, fit: BoxFit.cover),
+                )
+              : icon != null
+                  ? Opacity(
+                      opacity: icon.specific ? 1 : 0.55,
+                      child: Text(icon.emoji, style: const TextStyle(fontSize: 22)),
+                    )
+                  : const Icon(Icons.text_fields_rounded, size: 18, color: AppColors.slate300),
+        );
+      },
     );
   }
 }

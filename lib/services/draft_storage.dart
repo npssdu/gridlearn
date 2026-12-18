@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../logic/grid_builder.dart';
 import '../models/vocabulary.dart';
 import '../models/word.dart';
 
@@ -11,7 +12,8 @@ import '../models/word.dart';
 class DraftStorage {
   DraftStorage(this._prefs, {required String scope})
       : _scope = scope,
-        _key = 'gridlearn.draft.v2.$scope';
+        _key = 'gridlearn.draft.v2.$scope',
+        _shapeKey = 'gridlearn.gridShape.v1.$scope';
 
   /// Clave que usaba la versión web original (palabras, la más reciente primero).
   static const _legacyKey = 'gridlearn.words.v1';
@@ -19,6 +21,12 @@ class DraftStorage {
   final SharedPreferences _prefs;
   final String _scope;
   final String _key;
+  final String _shapeKey;
+
+  /// Tamaño de la grilla elegido por el usuario (5 x 6 si no eligió otro).
+  GridShape loadShape() => GridShape.tryParse(_prefs.getString(_shapeKey)) ?? GridShape.standard;
+
+  Future<void> saveShape(GridShape shape) => _prefs.setString(_shapeKey, shape.encode());
 
   Draft load() {
     try {

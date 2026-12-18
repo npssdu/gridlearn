@@ -97,6 +97,14 @@ class _WordFormState extends State<WordForm> {
   String? _required(String? value) =>
       (value == null || value.trim().isEmpty) ? 'Obligatorio' : null;
 
+  /// Obligatoria y sin repetir: cada palabra ocupa una sola casilla del cartón.
+  String? _englishNotRepeated(String? value) {
+    final empty = _required(value);
+    if (empty != null) return empty;
+    final controller = widget.controller;
+    return controller.hasWord(value!, exceptId: controller.editing?.id) ? 'Ya está en tu vocabulario' : null;
+  }
+
   @override
   Widget build(BuildContext context) {
     final editing = widget.controller.editing != null;
@@ -107,7 +115,7 @@ class _WordFormState extends State<WordForm> {
         focusNode: _englishFocus,
         decoration: const InputDecoration(hintText: 'Palabra en inglés'),
         textInputAction: TextInputAction.next,
-        validator: _required,
+        validator: _englishNotRepeated,
       ),
       TextFormField(
         controller: _spanish,

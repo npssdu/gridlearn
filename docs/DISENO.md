@@ -12,7 +12,7 @@ solo contorno; cuando se llenan se convierten en fichas de color.
 | Archivo | Uso |
 |---|---|
 | `assets/logo/gridlearn_logo.svg` | Logo completo (icono + palabra). Pantallas de acceso. |
-| `assets/logo/gridlearn_mark.svg` | Solo el icono. Encabezado, evaluación, favicon. |
+| `assets/logo/gridlearn_mark.svg` | Solo el icono. Encabezado (web), evaluación, favicon. |
 | `assets/icon/icon.png` | Icono de aplicación (esquinas redondeadas). |
 | `assets/icon/icon_foreground.svg/png` | Primer plano del icono adaptable de Android. |
 | `assets/icon/icon_maskable.svg` | Icono "maskable" a sangre (PWA). |
@@ -50,14 +50,22 @@ principal es `navy`, no negro. Reglas:
   contraste suficiente). El blanco solo se usa sobre `navy`.
 - **Estados**: éxito `success`, aviso `warning`, error `danger` (no se usa rojo puro).
 
-### Las 6 filas de la grilla
+### Las filas de la grilla
 
-Orden: `sky`, `amber`, `teal` (las fichas del logo, en su orden), `orange`,
-`periwinkle`, `rose`. De cada color base (`RowColors.fromBase`) salen:
+La grilla es de 5 columnas × 6 filas por defecto (`GridShape.standard` en
+`lib/logic/grid_builder.dart`); el usuario puede elegir de 3 a 6 columnas y de 3 a 8 filas.
+Orden de colores: `sky`, `amber`, `teal` (las fichas del logo, en su orden), `orange`,
+`periwinkle`, `rose`; con más de 6 filas se repiten. De cada color base (`RowColors.fromBase`) salen:
 
 - **Celda vacía**: solo contorno (`border`), como las celdas vacías del logo, con su número.
 - **Celda con palabra**: fondo `tint` (color + 84 % blanco) y borde `border`.
-- **Celda marcada**: la **ficha llena** con el color pleno, borde del mismo color y un check `navy`.
+- **Celda marcada** (en el juego Bingo de la evaluación; la grilla principal no se marca): la
+  **ficha llena** con el color pleno, borde del mismo color y un check `navy`.
+- **Botón de práctica de la fila**: una ficha estrecha a la izquierda con el color de la fila
+  (`tint`, o `marked` si la fila está tapada), con un ojo (todo visible), un ojo tachado
+  (oculto) o el icono de difuminar, y «EN» o «ES» según lo que tapa. Lo oculto se ve como una
+  franja `navy` al 12 % con «• • •»; lo difuminado, con un desenfoque que deja ver la forma
+  pero no se lee. El botón no sale en la impresión.
 
 ## Tipografía
 
@@ -95,7 +103,34 @@ Trazos: 2 px en celdas vacías y marcadas, 1,5 px en las demás; campos con foco
 ## Responsive
 
 Móvil (< 600), tablet (600–1023) y web/escritorio (≥ 1024) en `lib/layout/breakpoints.dart`.
-En móvil el menú de cuenta muestra solo el avatar y el logo se reduce para caber.
+El icono y el logo (`BrandLockup`) solo se ven en **web y escritorio**, arriba del título
+de cada sección. En **móvil y tablet** no se muestran, para dejar más espacio a la grilla;
+ahí el encabezado es el título con el menú de cuenta (solo el avatar en móvil).
+
+### Navegación
+
+Las mismas cinco entradas en todos los tamaños, con el mismo ícono y color:
+
+| Entrada | Color | Qué hace |
+|---|---|---|
+| Grilla | `sky` | El cartón de bingo (título, guardar, imprimir) |
+| Palabras | `teal` | Agregar y editar palabras; insignia naranja con cuántas hay |
+| **Evaluar** | `orange` | Botón destacado: abre la evaluación sin cambiar de sección |
+| Planes | `amber` | Planes de aprendizaje y progreso |
+| Guardados | `periwinkle` | Mis vocabularios guardados |
+
+- **Móvil y tablet:** barra flotante inferior `navy` (`FloatingNavBar`), con Evaluar como
+  círculo naranja que sobresale en el centro. El contenido deja espacio debajo para que la
+  barra no tape nada.
+- **Web / escritorio:** riel lateral `navy` (`SideNavRail`) con Evaluar
+  como ficha naranja. En la sección Grilla el formulario y el listado quedan a la derecha.
+- La sección activa se rellena con su color, como las fichas del logo. Tocarla de nuevo
+  vuelve al principio de la página.
+
+### Letra de la grilla
+
+`cellTextScale` en `breakpoints.dart`: 1,3 en móvil y 1,45 en tablet y web (inglés ≈ 14–16 px).
+Las palabras largas se reducen solas para caber en una casilla.
 
 ## Dónde vive cada cosa
 
@@ -103,6 +138,7 @@ En móvil el menú de cuenta muestra solo el avatar y el logo se reduce para cab
 lib/theme/app_theme.dart     colores, radios, ThemeData y estilos de título
 lib/theme/row_colors.dart    paleta de las 6 filas
 lib/widgets/brand_logo.dart  logo, icono y palabra
+lib/widgets/app_navigation.dart barra flotante inferior y riel lateral
 ```
 
 Cualquier color o radio nuevo debe salir de estos archivos, no escribirse suelto.

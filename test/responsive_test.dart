@@ -8,6 +8,9 @@ import 'package:gridlearn/services/auth/local_auth_service.dart';
 import 'package:gridlearn/services/local_vocabulary_repository.dart';
 import 'package:gridlearn/state/vocab_controller.dart';
 import 'package:gridlearn/theme/row_colors.dart';
+import 'package:gridlearn/screens/plans_screens.dart';
+import 'package:gridlearn/widgets/app_navigation.dart';
+import 'package:gridlearn/widgets/brand_logo.dart';
 import 'package:gridlearn/widgets/bingo_grid.dart';
 import 'package:gridlearn/widgets/export_menu.dart';
 import 'package:gridlearn/widgets/game/game_dialog.dart';
@@ -33,6 +36,12 @@ Future<VocabController> _pump(WidgetTester tester, Size size) async {
   return tester.widget<HomeScreen>(find.byType(HomeScreen)).controller;
 }
 
+/// Navegación principal (barra inferior en móvil/tablet, riel en web).
+Finder _nav(String tooltip) => find.byTooltip(tooltip);
+const _toGrid = 'Tu cartón de bingo';
+const _toWords = 'Agregar y editar palabras';
+const _toSaved = 'Mis vocabularios guardados';
+
 void main() {
   const sizes = {
     'móvil': Size(390, 844),
@@ -46,8 +55,12 @@ void main() {
 
       expect(find.text('Bingo de Vocabulario'), findsOneWidget);
       expect(find.byType(BingoGrid), findsOneWidget);
-      expect(find.text('Aún no agregaste palabras.'), findsOneWidget);
       expect(find.text('Modo local'), findsOneWidget);
+
+      // Las palabras se gestionan en la sección "Palabras".
+      await tester.tap(_nav(_toWords));
+      await tester.pumpAndSettle();
+      expect(find.text('Aún no agregaste palabras.'), findsOneWidget);
 
       await tester.enterText(find.widgetWithText(TextFormField, 'Palabra en inglés'), 'Sun');
       await tester.enterText(find.widgetWithText(TextFormField, 'Traducción al español'), 'Sol');
@@ -56,6 +69,10 @@ void main() {
 
       expect(controller.words, hasLength(1));
       expect(find.byType(WordList), findsOneWidget);
+
+      // De vuelta en la grilla, la palabra ocupa su casilla.
+      await tester.tap(_nav(_toGrid));
+      await tester.pumpAndSettle();
       expect(find.text('SUN'), findsWidgets);
       expect(tester.takeException(), isNull);
     });
@@ -63,11 +80,34 @@ void main() {
 
   testWidgets('validación: no agrega sin traducción', (tester) async {
     final controller = await _pump(tester, sizes['móvil']!);
+    await tester.tap(_nav(_toWords));
+    await tester.pumpAndSettle();
     await tester.enterText(find.widgetWithText(TextFormField, 'Palabra en inglés'), 'Sun');
     await tester.tap(find.text('Agregar'));
     await tester.pumpAndSettle();
     expect(controller.words, isEmpty);
     expect(find.text('Obligatorio'), findsOneWidget);
+  });
+
+  testWidgets('validación: no agrega una palabra que ya está (pero sí permite editarla)', (tester) async {
+    final controller = await _pump(tester, sizes['móvil']!);
+    controller.addWord(english: 'Sun', spanish: 'Sol');
+    await tester.tap(_nav(_toWords));
+    await tester.pumpAndSettle();
+    await tester.enterText(find.widgetWithText(TextFormField, 'Palabra en inglés'), ' sun ');
+    await tester.enterText(find.widgetWithText(TextFormField, 'Traducción al español'), 'Sol');
+    await tester.tap(find.text('Agregar'));
+    await tester.pumpAndSettle();
+    expect(controller.words, hasLength(1));
+    expect(find.text('Ya está en tu vocabulario'), findsOneWidget);
+
+    // Al editar "Sun" se puede conservar su propia palabra en inglés.
+    await tester.tap(find.byTooltip('Editar palabra'));
+    await tester.pumpAndSettle();
+    await tester.enterText(find.widgetWithText(TextFormField, 'Traducción al español'), 'El sol');
+    await tester.tap(find.text('Actualizar'));
+    await tester.pumpAndSettle();
+    expect(controller.words.single.spanish, 'El sol');
   });
 
   testWidgets('editar y eliminar palabras', (tester) async {
@@ -175,7 +215,7 @@ void main() {
       await tester.pumpAndSettle();
       expect(controller.words, isEmpty);
 
-      await tester.tap(find.text('Mis vocabularios'));
+      await tester.tap(_nav(_toSaved));
       await tester.pumpAndSettle();
       expect(find.byType(SavedVocabulariesScreen), findsOneWidget);
       expect(find.text('Pascua'), findsOneWidget);
@@ -222,9 +262,9 @@ void main() {
       controller.startNew();
       await tester.pumpAndSettle();
 
-      await tester.tap(find.text('Mis vocabularios'));
+      await tester.tap(_nav(_toSaved));
       await tester.pumpAndSettle();
-      await tester.tap(find.text('Evaluar'));
+      await tester.tap(find.widgetWithText(FilledButton, 'Evaluar'));
       await tester.pumpAndSettle();
 
       expect(controller.words.single.english, 'Sun');
@@ -237,14 +277,14 @@ void main() {
       await controller.save();
       await tester.pumpAndSettle();
 
-      await tester.tap(find.text('Mis vocabularios'));
+      await tester.tap(_nav(_toSaved));
       await tester.pumpAndSettle();
       await tester.tap(find.byTooltip('Eliminar vocabulario'));
       await tester.pumpAndSettle();
       await tester.tap(find.widgetWithText(FilledButton, 'Eliminar'));
       await tester.pumpAndSettle();
 
-      expect(find.textContaining('Aún no guardaste ningún vocabulario'), findsOneWidget);
+      expect(find.textContaining('Aún no guardaste ningún bingo'), findsOneWidget);
       expect(controller.words, isEmpty);
     });
   });
@@ -319,5 +359,107 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.byType(QuizBackdrop), findsNothing);
     });
+  });
+
+  group('navegación', () {
+    testWidgets('móvil y tablet usan la barra flotante; web, el riel lateral', (tester) async {
+      await _pump(tester, sizes['móvil']!);
+      expect(find.byType(FloatingNavBar), findsOneWidget);
+      expect(find.byType(SideNavRail), findsNothing);
+
+      await _pump(tester, sizes['tablet']!);
+      expect(find.byType(FloatingNavBar), findsOneWidget);
+
+      await _pump(tester, sizes['web']!);
+      expect(find.byType(SideNavRail), findsOneWidget);
+      expect(find.byType(FloatingNavBar), findsNothing);
+    });
+
+    for (final entry in {'móvil': sizes['móvil']!, 'web': sizes['web']!}.entries) {
+      testWidgets('${entry.key}: cada sección se abre desde la navegación', (tester) async {
+        await _pump(tester, entry.value);
+        for (final label in ['Grilla', 'Palabras', 'Evaluar', 'Planes', 'Guardados']) {
+          expect(find.text(label), findsOneWidget, reason: label);
+        }
+
+        await tester.tap(_nav(_toWords));
+        await tester.pumpAndSettle();
+        expect(find.text('Agregar palabra'), findsOneWidget);
+        expect(find.byType(BingoGrid), findsNothing);
+
+        await tester.tap(_nav('Planes de aprendizaje'));
+        await tester.pump();
+        expect(find.byType(PlansScreen), findsOneWidget);
+
+        await tester.tap(_nav(_toSaved));
+        await tester.pumpAndSettle();
+        expect(find.byType(SavedVocabulariesScreen), findsOneWidget);
+        expect(find.textContaining('Aún no guardaste'), findsOneWidget);
+
+        await tester.tap(_nav(_toGrid));
+        await tester.pumpAndSettle();
+        expect(find.byType(BingoGrid), findsOneWidget);
+        expect(tester.takeException(), isNull);
+      });
+    }
+
+    testWidgets('"Evaluar" abre la evaluación sin cambiar de sección', (tester) async {
+      await _pump(tester, sizes['móvil']!);
+      await tester.tap(_nav(_toWords));
+      await tester.pumpAndSettle();
+      await tester.tap(_nav('Comenzar evaluación'));
+      await tester.pumpAndSettle();
+      expect(find.text('Modo Evaluación'), findsOneWidget);
+      await tester.tap(find.text('Cerrar'));
+      await tester.pumpAndSettle();
+      expect(find.text('Agregar palabra'), findsOneWidget);
+    });
+
+    testWidgets('"Palabras" muestra cuántas hay', (tester) async {
+      final controller = await _pump(tester, sizes['móvil']!);
+      controller.addWord(english: 'Sun', spanish: 'Sol');
+      controller.addWord(english: 'Egg', spanish: 'Huevo');
+      await tester.pumpAndSettle();
+      expect(
+        find.descendant(of: find.byType(FloatingNavBar), matching: find.text('2')),
+        findsOneWidget,
+      );
+    });
+
+    testWidgets('con la grilla vacía, "Escribir mis palabras" lleva a Palabras', (tester) async {
+      await _pump(tester, sizes['móvil']!);
+      await tester.ensureVisible(find.text('Escribir mis palabras'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Escribir mis palabras'));
+      await tester.pumpAndSettle();
+      expect(find.text('Agregar palabra'), findsOneWidget);
+    });
+  });
+
+  testWidgets('móvil: las casillas usan letra más grande que antes', (tester) async {
+    final controller = await _pump(tester, sizes['móvil']!);
+    controller.addWord(english: 'Sun', spanish: 'Sol', phonetic: 'san');
+    await tester.pumpAndSettle();
+    final english = tester.widget<Text>(find.text('SUN'));
+    final spanish = tester.widget<Text>(find.descendant(of: find.byType(BingoGrid), matching: find.text('Sol')));
+    // Antes: 9,9 px y 9 px en móvil.
+    expect(english.style!.fontSize, greaterThanOrEqualTo(14));
+    expect(spanish.style!.fontSize, greaterThanOrEqualTo(13));
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('el icono y el logo se ven en web, no en móvil ni tablet', (tester) async {
+    for (final entry in sizes.entries) {
+      await _pump(tester, entry.value);
+      final isWeb = entry.key == 'web';
+      expect(find.byType(BrandLockup), isWeb ? findsOneWidget : findsNothing, reason: entry.key);
+      // En web el logo va en el encabezado, no repetido en el riel.
+      expect(
+        find.descendant(of: find.byType(SideNavRail), matching: find.byType(BrandMark)),
+        findsNothing,
+        reason: entry.key,
+      );
+      expect(tester.takeException(), isNull, reason: entry.key);
+    }
   });
 }

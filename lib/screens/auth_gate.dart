@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../images/word_images.dart';
+import '../plans/learning_progress.dart';
+import '../plans/progress_repository.dart';
 import '../services/auth/auth_service.dart';
 import '../services/draft_storage.dart';
 import '../services/vocabulary_repository.dart';
@@ -17,6 +20,7 @@ class AuthGate extends StatelessWidget {
     required this.auth,
     required this.prefs,
     required this.repositoryFor,
+    required this.progressRepositoryFor,
   });
 
   final AuthService auth;
@@ -24,6 +28,9 @@ class AuthGate extends StatelessWidget {
 
   /// Crea el repositorio de vocabularios del usuario con sesión.
   final VocabularyRepository Function(AppUser user) repositoryFor;
+
+  /// Crea el repositorio de progreso (palabras aprendidas) del usuario.
+  final ProgressRepository Function(AppUser user) progressRepositoryFor;
 
   @override
   Widget build(BuildContext context) {
@@ -42,6 +49,7 @@ class AuthGate extends StatelessWidget {
           user: user,
           prefs: prefs,
           repository: repositoryFor(user),
+          progressRepository: progressRepositoryFor(user),
         );
       },
     );
@@ -55,12 +63,14 @@ class _Workspace extends StatefulWidget {
     required this.user,
     required this.prefs,
     required this.repository,
+    required this.progressRepository,
   });
 
   final AuthService auth;
   final AppUser user;
   final SharedPreferences prefs;
   final VocabularyRepository repository;
+  final ProgressRepository progressRepository;
 
   @override
   State<_Workspace> createState() => _WorkspaceState();
@@ -72,14 +82,27 @@ class _WorkspaceState extends State<_Workspace> {
     draft: DraftStorage(widget.prefs, scope: widget.user.id),
   );
 
+  late final LearningProgress _progress = LearningProgress(widget.progressRepository);
+
+  /// Iconos del catálogo e imágenes propias de las palabras (en este dispositivo).
+  late final WordImages _images = WordImages(widget.prefs, scope: widget.user.id);
+
   @override
   void dispose() {
+    _progress.dispose();
+    _images.dispose();
     _controller.dispose();
     super.dispose();
   }
 
   @override
   Widget build(BuildContext context) {
-    return HomeScreen(controller: _controller, auth: widget.auth, user: widget.user);
+    return HomeScreen(
+      controller: _controller,
+      progress: _progress,
+      images: _images,
+      auth: widget.auth,
+      user: widget.user,
+    );
   }
 }

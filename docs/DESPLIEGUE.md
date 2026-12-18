@@ -20,8 +20,17 @@ manipule el cliente.
 
 1. Crea un proyecto en <https://supabase.com> (elige región cercana a tus usuarios).
 2. Crea las tablas, políticas y funciones. Elige **una** vía:
-   - **Panel**: *SQL Editor* → pega el contenido de
-     `supabase/migrations/20260101000000_init_gridlearn.sql` → *Run*.
+   - **Panel**: *SQL Editor* → pega y ejecuta (*Run*), **en este orden**, los archivos de
+     `supabase/migrations/`:
+     1. `20260101000000_init_gridlearn.sql` (vocabularios y su seguridad)
+     2. `20261105000000_learning_plans.sql` (planes de aprendizaje y progreso)
+     3. `20261105000001_seed_learning_plans.sql` (primera versión de los planes; ≈550 KB)
+     4. `20261114000000_catalog_phonetics.sql` (columna de fonética del catálogo)
+     5. `20261114000001_seed_plans_v2_phonetics.sql` (los 10 planes, 6485 palabras con
+        fonética; ≈1,1 MB. Si el editor se queda corto, usa la CLI)
+     6. `20261114000002_plan_word_progress.sql` (progreso por plan: palabras en uso y
+        aprendidas; origen de cada palabra de un bingo)
+     7. `20261114000003_catalog_icons.sql` (icono de cada palabra del catálogo; ≈170 KB)
    - **CLI**:
      ```bash
      supabase init            # solo la primera vez
@@ -57,6 +66,9 @@ auth.users 1 ──< vocabularies 1 ──< vocabulary_words
   `english`, `spanish`, `phonetic`.
 - Función `save_vocabulary(p_id, p_title, p_words)`: guarda o actualiza un vocabulario
   y reemplaza sus palabras en **una sola transacción**.
+- **Planes de aprendizaje** (`learning_plans`, `plan_lessons`, `catalog_words`,
+  `plan_words`: catálogo público de solo lectura, con la fonética AFI de cada palabra) y **progreso** (`plan_word_progress`:
+  palabras en uso y aprendidas de cada plan, por usuario con RLS; función `plan_progress()`). Detalles en [`PLANES.md`](PLANES.md).
 
 ### Probar el esquema
 

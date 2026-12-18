@@ -50,3 +50,12 @@ env.json
 # Dependencias de las pruebas SQL
 supabase/tests/node_modules/
 supabase/tests/package-lock.json
+
+# Caché de Python de los scripts de tool/
+__pycache__/
+
+# Caché del CLI de Supabase
+supabase/.temp/
+
+# PDFs de las listas de vocabulario (derechos de autor; ver docs/PLANES.md)
+assets/plans/sources/

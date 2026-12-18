@@ -3,13 +3,14 @@ import 'dart:async';
 import 'package:flutter/foundation.dart';
 
 import '../logic/grid_builder.dart';
+import '../logic/row_cover.dart';
 import '../models/vocabulary.dart';
 import '../models/word.dart';
 import '../services/draft_storage.dart';
 import '../services/vocabulary_repository.dart';
 
 /// Estado del vocabulario que se está editando: título opcional, palabras,
-/// grilla del bingo, casillas marcadas, y guardado/apertura de vocabularios.
+/// grilla del bingo y guardado/apertura de vocabularios.
 ///
 /// Las palabras se guardan en orden de llegada (la primera ocupa la primera
 /// casilla). El borrador se conserva localmente para no perder el trabajo al
@@ -23,7 +24,8 @@ class VocabController extends ChangeNotifier {
     _title = restored.vocabulary.title;
     _words = [...restored.vocabulary.words];
     _dirty = restored.dirty;
-    _grid = buildGrid(_words);
+    _shape = draft.loadShape();
+    _grid = buildGrid(_words, _shape);
   }
 
   final VocabularyRepository _repository;
@@ -33,7 +35,10 @@ class VocabController extends ChangeNotifier {
   String _title = '';
   List<Word> _words = [];
   late List<GridSlot> _grid;
-  final Set<String> _marked = {};
+  late GridShape _shape;
+
+  /// Filas tapadas para practicar (no se guarda: es solo para la sesión).
+  final Map<int, RowCover> _rowCovers = {};
   Word? _editing;
   bool _dirty = false;
   bool _saving = false;
@@ -46,6 +51,20 @@ class VocabController extends ChangeNotifier {
   /// Palabras en orden de llegada.
   List<Word> get words => List.unmodifiable(_words);
   List<GridSlot> get grid => _grid;
+
+  /// Dimensiones de la grilla (5 x 6 por defecto).
+  GridShape get shape => _shape;
+
+  /// Cambia las dimensiones de la grilla. Las palabras no cambian: si no caben,
+  /// siguen en el listado. Se recuerda para la próxima vez.
+  void setShape(GridShape shape) {
+    if (shape == _shape) return;
+    _shape = shape;
+    _rowCovers.clear();
+    _grid = buildGrid(_words, _shape);
+    unawaited(_draft.saveShape(shape));
+    notifyListeners();
+  }
   Word? get editing => _editing;
   bool get saving => _saving;
 
@@ -57,8 +76,6 @@ class VocabController extends ChangeNotifier {
   /// El vocabulario abierto ya está guardado y sin cambios pendientes.
   bool get isSaved => _id != null && !_dirty;
 
-  bool isMarked(String slotId) => _marked.contains(slotId);
-
   // --- Título y palabras ----------------------------------------------------
 
   void setTitle(String value) {
@@ -66,6 +83,13 @@ class VocabController extends ChangeNotifier {
     if (next == _title) return;
     _title = next;
     _changed();
+  }
+
+  /// Si [english] ya está en el vocabulario (sin distinguir mayúsculas),
+  /// sin contar la palabra [exceptId] (la que se está editando).
+  bool hasWord(String english, {String? exceptId}) {
+    final id = english.trim().toLowerCase();
+    return _words.any((w) => w.id != exceptId && w.english.trim().toLowerCase() == id);
   }
 
   void addWord({required String english, required String spanish, String phonetic = ''}) {
@@ -96,9 +120,64 @@ class VocabController extends ChangeNotifier {
     ]);
   }
 
+  /// Cómo está tapada la fila [row] (empieza en 0).
+  RowCover rowCover(int row) => _rowCovers[row] ?? RowCover.none;
+
+  /// Hay alguna fila tapada.
+  bool get hasRowCovers => _rowCovers.isNotEmpty;
+
+  /// Difumina u oculta el inglés o el español de la fila [row] para practicarla.
+  void setRowCover(int row, RowCover cover) {
+    if (rowCover(row) == cover) return;
+    cover == RowCover.none ? _rowCovers.remove(row) : _rowCovers[row] = cover;
+    notifyListeners();
+  }
+
+  /// Destapa todas las filas.
+  void clearRowCovers() {
+    if (_rowCovers.isEmpty) return;
+    _rowCovers.clear();
+    notifyListeners();
+  }
+
+  /// Casillas libres en la grilla.
+  int get freeSlots => _words.length >= _shape.size ? 0 : _shape.size - _words.length;
+
+  /// Agrega al final varias palabras (por ejemplo, las elegidas en una lección).
+  /// Se saltan las que ya están en el vocabulario. Devuelve las agregadas.
+  List<Word> addWords(List<({String english, String spanish, String phonetic, String source})> words) {
+    final now = DateTime.now();
+    final added = <Word>[];
+    final seen = {for (final w in _words) w.english.trim().toLowerCase()};
+    for (final w in words) {
+      if (!seen.add(w.english.trim().toLowerCase())) continue;
+      added.add(Word(
+        id: '${now.microsecondsSinceEpoch}-${_idCounter++}',
+        english: w.english.trim(),
+        spanish: w.spanish.trim(),
+        phonetic: w.phonetic.trim(),
+        source: w.source,
+        createdAt: now.millisecondsSinceEpoch,
+      ));
+    }
+    if (added.isNotEmpty) {
+      _editing = null;
+      _setWords([..._words, ...added]);
+    }
+    return added;
+  }
+
+  /// Quita todas las palabras (el título se conserva). Devuelve las quitadas.
+  List<Word> clearWords() {
+    final removed = [..._words];
+    if (removed.isEmpty) return removed;
+    _editing = null;
+    _setWords([]);
+    return removed;
+  }
+
   void removeWord(String id) {
     if (_editing?.id == id) _editing = null;
-    _marked.remove(id);
     _setWords(_words.where((w) => w.id != id).toList());
   }
 
@@ -109,11 +188,6 @@ class VocabController extends ChangeNotifier {
 
   void cancelEditing() {
     _editing = null;
-    notifyListeners();
-  }
-
-  void toggleMarked(String slotId) {
-    if (!_marked.remove(slotId)) _marked.add(slotId);
     notifyListeners();
   }
 
@@ -152,6 +226,31 @@ class VocabController extends ChangeNotifier {
   /// Empieza un vocabulario vacío (descarta el actual).
   void startNew() => _replaceWith(const Vocabulary(), dirty: false);
 
+  /// Empieza un vocabulario nuevo, aún sin guardar, con [title] y [words]
+  /// (por ejemplo, una lección de un plan de aprendizaje, con su fonética).
+  void startWith({
+    required String title,
+    required List<({String english, String spanish, String phonetic})> words,
+  }) {
+    final now = DateTime.now();
+    _replaceWith(
+      Vocabulary(
+        title: title.length > maxTitleLength ? title.substring(0, maxTitleLength) : title,
+        words: [
+          for (final w in words)
+            Word(
+              id: '${now.microsecondsSinceEpoch}-${_idCounter++}',
+              english: w.english,
+              spanish: w.spanish,
+              phonetic: w.phonetic,
+              createdAt: now.millisecondsSinceEpoch,
+            ),
+        ],
+      ),
+      dirty: true,
+    );
+  }
+
   /// Borra el borrador local (al cerrar sesión).
   Future<void> discardDraft() => _draft.clear();
 
@@ -163,15 +262,15 @@ class VocabController extends ChangeNotifier {
     _words = [...vocabulary.words];
     _dirty = dirty;
     _editing = null;
-    _marked.clear();
-    _grid = buildGrid(_words);
+    _rowCovers.clear();
+    _grid = buildGrid(_words, _shape);
     unawaited(_persistDraft());
     notifyListeners();
   }
 
   void _setWords(List<Word> next) {
     _words = next;
-    _grid = buildGrid(_words);
+    _grid = buildGrid(_words, _shape);
     _changed();
   }
 

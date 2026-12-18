@@ -39,6 +39,7 @@ class AdventureSession {
 
   final Map<String, int> _level = {};
   final Map<String, int> _misses = {};
+  final Set<String> _right = {};
   final Map<String, int> _cooldown = {};
   String? _lastWordId;
   final Stopwatch _clock = Stopwatch()..start();
@@ -80,6 +81,7 @@ class AdventureSession {
     final id = q.word.id;
     if (verdict.isRight) {
       correct++;
+      _right.add(id);
       score += (verdict == Verdict.almost ? 70 : 100) + 20 * min(streak, 5);
       streak++;
       bestStreak = max(bestStreak, streak);
@@ -117,6 +119,7 @@ class AdventureSession {
       total: answered,
       bestStreak: bestStreak,
       missed: missedWords,
+      rightIds: {..._right},
       duration: _clock.elapsed,
     );
   }

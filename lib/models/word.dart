@@ -10,6 +10,7 @@ class Word {
     this.phonetic = '',
     required this.createdAt,
     this.updatedAt,
+    this.source = '',
   });
 
   final String id;
@@ -18,6 +19,13 @@ class Word {
   final String phonetic;
   final int createdAt;
   final int? updatedAt;
+
+  /// De dónde viene: `plan|clave` si se agregó desde una lección de un plan
+  /// (ver `planWordId`), o vacío si se escribió a mano. Sirve para marcarla como
+  /// aprendida al superar una evaluación.
+  final String source;
+
+  bool get fromPlan => source.isNotEmpty;
 
   Word copyWith({
     String? english,
@@ -32,6 +40,7 @@ class Word {
       phonetic: phonetic ?? this.phonetic,
       createdAt: createdAt,
       updatedAt: updatedAt ?? this.updatedAt,
+      source: source,
     );
   }
 
@@ -43,6 +52,7 @@ class Word {
       phonetic: '${json['phonetic'] ?? ''}',
       createdAt: (json['createdAt'] as num?)?.toInt() ?? 0,
       updatedAt: (json['updatedAt'] as num?)?.toInt(),
+      source: '${json['source'] ?? ''}',
     );
   }
 
@@ -53,5 +63,6 @@ class Word {
         'phonetic': phonetic,
         'createdAt': createdAt,
         if (updatedAt != null) 'updatedAt': updatedAt,
+        if (source.isNotEmpty) 'source': source,
       };
 }

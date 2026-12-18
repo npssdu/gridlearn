@@ -1,0 +1,6002 @@
+[
+ {
+  "lesson": 1,
+  "rank": 1,
+  "english": "all",
+  "spanish": "todas"
+ },
+ {
+  "lesson": 1,
+  "rank": 2,
+  "english": "and",
+  "spanish": "y"
+ },
+ {
+  "lesson": 1,
+  "rank": 3,
+  "english": "boy",
+  "spanish": "niño"
+ },
+ {
+  "lesson": 1,
+  "rank": 4,
+  "english": "car",
+  "spanish": "coche"
+ },
+ {
+  "lesson": 1,
+  "rank": 5,
+  "english": "cat",
+  "spanish": "gato"
+ },
+ {
+  "lesson": 1,
+  "rank": 6,
+  "english": "day",
+  "spanish": "día"
+ },
+ {
+  "lesson": 1,
+  "rank": 7,
+  "english": "end",
+  "spanish": "fin"
+ },
+ {
+  "lesson": 1,
+  "rank": 8,
+  "english": "family",
+  "spanish": "familia"
+ },
+ {
+  "lesson": 1,
+  "rank": 9,
+  "english": "home",
+  "spanish": "casa"
+ },
+ {
+  "lesson": 1,
+  "rank": 10,
+  "english": "it",
+  "spanish": "eso"
+ },
+ {
+  "lesson": 1,
+  "rank": 11,
+  "english": "man",
+  "spanish": "hombre"
+ },
+ {
+  "lesson": 1,
+  "rank": 12,
+  "english": "name",
+  "spanish": "nombre"
+ },
+ {
+  "lesson": 1,
+  "rank": 13,
+  "english": "one",
+  "spanish": "uno"
+ },
+ {
+  "lesson": 1,
+  "rank": 14,
+  "english": "people",
+  "spanish": "personas"
+ },
+ {
+  "lesson": 1,
+  "rank": 15,
+  "english": "read",
+  "spanish": "leer"
+ },
+ {
+  "lesson": 1,
+  "rank": 16,
+  "english": "school",
+  "spanish": "colegio"
+ },
+ {
+  "lesson": 1,
+  "rank": 17,
+  "english": "speak",
+  "spanish": "hablar"
+ },
+ {
+  "lesson": 1,
+  "rank": 18,
+  "english": "the",
+  "spanish": "la"
+ },
+ {
+  "lesson": 1,
+  "rank": 19,
+  "english": "this",
+  "spanish": "esta"
+ },
+ {
+  "lesson": 1,
+  "rank": 20,
+  "english": "you",
+  "spanish": "tú"
+ },
+ {
+  "lesson": 2,
+  "rank": 21,
+  "english": "ask",
+  "spanish": "pedir"
+ },
+ {
+  "lesson": 2,
+  "rank": 22,
+  "english": "book",
+  "spanish": "libro"
+ },
+ {
+  "lesson": 2,
+  "rank": 23,
+  "english": "can",
+  "spanish": "pueden"
+ },
+ {
+  "lesson": 2,
+  "rank": 24,
+  "english": "dog",
+  "spanish": "perro"
+ },
+ {
+  "lesson": 2,
+  "rank": 25,
+  "english": "eye",
+  "spanish": "ojo"
+ },
+ {
+  "lesson": 2,
+  "rank": 26,
+  "english": "first",
+  "spanish": "primero"
+ },
+ {
+  "lesson": 2,
+  "rank": 27,
+  "english": "go",
+  "spanish": "Vamos"
+ },
+ {
+  "lesson": 2,
+  "rank": 28,
+  "english": "he",
+  "spanish": "él"
+ },
+ {
+  "lesson": 2,
+  "rank": 29,
+  "english": "child",
+  "spanish": "niño"
+ },
+ {
+  "lesson": 2,
+  "rank": 30,
+  "english": "in",
+  "spanish": "en"
+ },
+ {
+  "lesson": 2,
+  "rank": 31,
+  "english": "learn",
+  "spanish": "aprender"
+ },
+ {
+  "lesson": 2,
+  "rank": 32,
+  "english": "morning",
+  "spanish": "Mañana"
+ },
+ {
+  "lesson": 2,
+  "rank": 33,
+  "english": "open",
+  "spanish": "abierto"
+ },
+ {
+  "lesson": 2,
+  "rank": 34,
+  "english": "play",
+  "spanish": "tocar"
+ },
+ {
+  "lesson": 2,
+  "rank": 35,
+  "english": "question",
+  "spanish": "pregunta"
+ },
+ {
+  "lesson": 2,
+  "rank": 36,
+  "english": "room",
+  "spanish": "habitación"
+ },
+ {
+  "lesson": 2,
+  "rank": 37,
+  "english": "say",
+  "spanish": "decir"
+ },
+ {
+  "lesson": 2,
+  "rank": 38,
+  "english": "start",
+  "spanish": "comienzo"
+ },
+ {
+  "lesson": 2,
+  "rank": 39,
+  "english": "today",
+  "spanish": "hoy"
+ },
+ {
+  "lesson": 2,
+  "rank": 40,
+  "english": "word",
+  "spanish": "palabra"
+ },
+ {
+  "lesson": 3,
+  "rank": 41,
+  "english": "about",
+  "spanish": "acerca de"
+ },
+ {
+  "lesson": 3,
+  "rank": 42,
+  "english": "at",
+  "spanish": "a"
+ },
+ {
+  "lesson": 3,
+  "rank": 43,
+  "english": "brother",
+  "spanish": "hermano"
+ },
+ {
+  "lesson": 3,
+  "rank": 44,
+  "english": "drink",
+  "spanish": "beber"
+ },
+ {
+  "lesson": 3,
+  "rank": 45,
+  "english": "easy",
+  "spanish": "fácil"
+ },
+ {
+  "lesson": 3,
+  "rank": 46,
+  "english": "father",
+  "spanish": "padre"
+ },
+ {
+  "lesson": 3,
+  "rank": 47,
+  "english": "girl",
+  "spanish": "niña"
+ },
+ {
+  "lesson": 3,
+  "rank": 48,
+  "english": "help",
+  "spanish": "ayuda"
+ },
+ {
+  "lesson": 3,
+  "rank": 49,
+  "english": "chair",
+  "spanish": "silla"
+ },
+ {
+  "lesson": 3,
+  "rank": 50,
+  "english": "know",
+  "spanish": "saber"
+ },
+ {
+  "lesson": 3,
+  "rank": 51,
+  "english": "my",
+  "spanish": "mi"
+ },
+ {
+  "lesson": 3,
+  "rank": 52,
+  "english": "new",
+  "spanish": "nuevo"
+ },
+ {
+  "lesson": 3,
+  "rank": 53,
+  "english": "paper",
+  "spanish": "papel"
+ },
+ {
+  "lesson": 3,
+  "rank": 54,
+  "english": "please",
+  "spanish": "Por favor"
+ },
+ {
+  "lesson": 3,
+  "rank": 55,
+  "english": "rich",
+  "spanish": "Rico"
+ },
+ {
+  "lesson": 3,
+  "rank": 56,
+  "english": "she",
+  "spanish": "ella"
+ },
+ {
+  "lesson": 3,
+  "rank": 57,
+  "english": "show",
+  "spanish": "show"
+ },
+ {
+  "lesson": 3,
+  "rank": 58,
+  "english": "son",
+  "spanish": "hijo"
+ },
+ {
+  "lesson": 3,
+  "rank": 59,
+  "english": "they",
+  "spanish": "ellos"
+ },
+ {
+  "lesson": 3,
+  "rank": 60,
+  "english": "what",
+  "spanish": "qué"
+ },
+ {
+  "lesson": 4,
+  "rank": 61,
+  "english": "always",
+  "spanish": "siempre"
+ },
+ {
+  "lesson": 4,
+  "rank": 62,
+  "english": "be",
+  "spanish": "ser"
+ },
+ {
+  "lesson": 4,
+  "rank": 63,
+  "english": "body",
+  "spanish": "cuerpo"
+ },
+ {
+  "lesson": 4,
+  "rank": 64,
+  "english": "careful",
+  "spanish": "Cuidado"
+ },
+ {
+  "lesson": 4,
+  "rank": 65,
+  "english": "cry",
+  "spanish": "llorar"
+ },
+ {
+  "lesson": 4,
+  "rank": 66,
+  "english": "door",
+  "spanish": "puerta"
+ },
+ {
+  "lesson": 4,
+  "rank": 67,
+  "english": "everything",
+  "spanish": "todo"
+ },
+ {
+  "lesson": 4,
+  "rank": 68,
+  "english": "face",
+  "spanish": "cara"
+ },
+ {
+  "lesson": 4,
+  "rank": 69,
+  "english": "her",
+  "spanish": "su"
+ },
+ {
+  "lesson": 4,
+  "rank": 70,
+  "english": "if",
+  "spanish": "Si"
+ },
+ {
+  "lesson": 4,
+  "rank": 71,
+  "english": "many",
+  "spanish": "muchos"
+ },
+ {
+  "lesson": 4,
+  "rank": 72,
+  "english": "no",
+  "spanish": "No"
+ },
+ {
+  "lesson": 4,
+  "rank": 73,
+  "english": "pen",
+  "spanish": "bolígrafo"
+ },
+ {
+  "lesson": 4,
+  "rank": 74,
+  "english": "place",
+  "spanish": "sitio"
+ },
+ {
+  "lesson": 4,
+  "rank": 75,
+  "english": "road",
+  "spanish": "la carretera"
+ },
+ {
+  "lesson": 4,
+  "rank": 76,
+  "english": "stop",
+  "spanish": "detener"
+ },
+ {
+  "lesson": 4,
+  "rank": 77,
+  "english": "student",
+  "spanish": "estudiante"
+ },
+ {
+  "lesson": 4,
+  "rank": 78,
+  "english": "two",
+  "spanish": "dos"
+ },
+ {
+  "lesson": 4,
+  "rank": 79,
+  "english": "want",
+  "spanish": "desear"
+ },
+ {
+  "lesson": 4,
+  "rank": 80,
+  "english": "where",
+  "spanish": "dónde"
+ },
+ {
+  "lesson": 5,
+  "rank": 81,
+  "english": "answer",
+  "spanish": "responder"
+ },
+ {
+  "lesson": 5,
+  "rank": 82,
+  "english": "between",
+  "spanish": "Entre"
+ },
+ {
+  "lesson": 5,
+  "rank": 83,
+  "english": "clear",
+  "spanish": "claro"
+ },
+ {
+  "lesson": 5,
+  "rank": 84,
+  "english": "country",
+  "spanish": "país"
+ },
+ {
+  "lesson": 5,
+  "rank": 85,
+  "english": "dance",
+  "spanish": "danza"
+ },
+ {
+  "lesson": 5,
+  "rank": 86,
+  "english": "do",
+  "spanish": "hacer"
+ },
+ {
+  "lesson": 5,
+  "rank": 87,
+  "english": "each",
+  "spanish": "cada"
+ },
+ {
+  "lesson": 5,
+  "rank": 88,
+  "english": "friend",
+  "spanish": "amigo"
+ },
+ {
+  "lesson": 5,
+  "rank": 89,
+  "english": "his",
+  "spanish": "su"
+ },
+ {
+  "lesson": 5,
+  "rank": 90,
+  "english": "job",
+  "spanish": "trabajo"
+ },
+ {
+  "lesson": 5,
+  "rank": 91,
+  "english": "life",
+  "spanish": "vida"
+ },
+ {
+  "lesson": 5,
+  "rank": 92,
+  "english": "more",
+  "spanish": "más"
+ },
+ {
+  "lesson": 5,
+  "rank": 93,
+  "english": "park",
+  "spanish": "parque"
+ },
+ {
+  "lesson": 5,
+  "rank": 94,
+  "english": "person",
+  "spanish": "persona"
+ },
+ {
+  "lesson": 5,
+  "rank": 95,
+  "english": "ready",
+  "spanish": "Listo"
+ },
+ {
+  "lesson": 5,
+  "rank": 96,
+  "english": "second",
+  "spanish": "segundo"
+ },
+ {
+  "lesson": 5,
+  "rank": 97,
+  "english": "soon",
+  "spanish": "pronto"
+ },
+ {
+  "lesson": 5,
+  "rank": 98,
+  "english": "that",
+  "spanish": "ese"
+ },
+ {
+  "lesson": 5,
+  "rank": 99,
+  "english": "we",
+  "spanish": "nosotros"
+ },
+ {
+  "lesson": 5,
+  "rank": 100,
+  "english": "why",
+  "spanish": "por qué"
+ },
+ {
+  "lesson": 6,
+  "rank": 101,
+  "english": "able",
+  "spanish": "poder"
+ },
+ {
+  "lesson": 6,
+  "rank": 102,
+  "english": "before",
+  "spanish": "antes de"
+ },
+ {
+  "lesson": 6,
+  "rank": 103,
+  "english": "but",
+  "spanish": "pero"
+ },
+ {
+  "lesson": 6,
+  "rank": 104,
+  "english": "clean",
+  "spanish": "limpiar"
+ },
+ {
+  "lesson": 6,
+  "rank": 105,
+  "english": "close",
+  "spanish": "cerca"
+ },
+ {
+  "lesson": 6,
+  "rank": 106,
+  "english": "dream",
+  "spanish": "sueño"
+ },
+ {
+  "lesson": 6,
+  "rank": 107,
+  "english": "eight",
+  "spanish": "ocho"
+ },
+ {
+  "lesson": 6,
+  "rank": 108,
+  "english": "for",
+  "spanish": "para"
+ },
+ {
+  "lesson": 6,
+  "rank": 109,
+  "english": "hand",
+  "spanish": "mano"
+ },
+ {
+  "lesson": 6,
+  "rank": 110,
+  "english": "inside",
+  "spanish": "dentro"
+ },
+ {
+  "lesson": 6,
+  "rank": 111,
+  "english": "now",
+  "spanish": "ahora"
+ },
+ {
+  "lesson": 6,
+  "rank": 112,
+  "english": "or",
+  "spanish": "o"
+ },
+ {
+  "lesson": 6,
+  "rank": 113,
+  "english": "picture",
+  "spanish": "imagen"
+ },
+ {
+  "lesson": 6,
+  "rank": 114,
+  "english": "river",
+  "spanish": "río"
+ },
+ {
+  "lesson": 6,
+  "rank": 115,
+  "english": "ship",
+  "spanish": "Embarcacion"
+ },
+ {
+  "lesson": 6,
+  "rank": 116,
+  "english": "shop",
+  "spanish": "tienda"
+ },
+ {
+  "lesson": 6,
+  "rank": 117,
+  "english": "sit",
+  "spanish": "sentar"
+ },
+ {
+  "lesson": 6,
+  "rank": 118,
+  "english": "table",
+  "spanish": "mesa"
+ },
+ {
+  "lesson": 6,
+  "rank": 119,
+  "english": "very",
+  "spanish": "muy"
+ },
+ {
+  "lesson": 6,
+  "rank": 120,
+  "english": "write",
+  "spanish": "escribir"
+ },
+ {
+  "lesson": 7,
+  "rank": 121,
+  "english": "air",
+  "spanish": "aire"
+ },
+ {
+  "lesson": 7,
+  "rank": 122,
+  "english": "black",
+  "spanish": "negro"
+ },
+ {
+  "lesson": 7,
+  "rank": 123,
+  "english": "cinema",
+  "spanish": "cine"
+ },
+ {
+  "lesson": 7,
+  "rank": 124,
+  "english": "daughter",
+  "spanish": "hija"
+ },
+ {
+  "lesson": 7,
+  "rank": 125,
+  "english": "eat",
+  "spanish": "comer"
+ },
+ {
+  "lesson": 7,
+  "rank": 126,
+  "english": "from",
+  "spanish": "desde"
+ },
+ {
+  "lesson": 7,
+  "rank": 127,
+  "english": "good",
+  "spanish": "bueno"
+ },
+ {
+  "lesson": 7,
+  "rank": 128,
+  "english": "head",
+  "spanish": "cabeza"
+ },
+ {
+  "lesson": 7,
+  "rank": 129,
+  "english": "cheese",
+  "spanish": "queso"
+ },
+ {
+  "lesson": 7,
+  "rank": 130,
+  "english": "important",
+  "spanish": "importante"
+ },
+ {
+  "lesson": 7,
+  "rank": 131,
+  "english": "land",
+  "spanish": "tierra"
+ },
+ {
+  "lesson": 7,
+  "rank": 132,
+  "english": "money",
+  "spanish": "dinero"
+ },
+ {
+  "lesson": 7,
+  "rank": 133,
+  "english": "pay",
+  "spanish": "pagar"
+ },
+ {
+  "lesson": 7,
+  "rank": 134,
+  "english": "problem",
+  "spanish": "problema"
+ },
+ {
+  "lesson": 7,
+  "rank": 135,
+  "english": "run",
+  "spanish": "correr"
+ },
+ {
+  "lesson": 7,
+  "rank": 136,
+  "english": "same",
+  "spanish": "mismo"
+ },
+ {
+  "lesson": 7,
+  "rank": 137,
+  "english": "see",
+  "spanish": "ver"
+ },
+ {
+  "lesson": 7,
+  "rank": 138,
+  "english": "send",
+  "spanish": "enviar"
+ },
+ {
+  "lesson": 7,
+  "rank": 139,
+  "english": "thing",
+  "spanish": "cosa"
+ },
+ {
+  "lesson": 7,
+  "rank": 140,
+  "english": "work",
+  "spanish": "trabajo"
+ },
+ {
+  "lesson": 8,
+  "rank": 141,
+  "english": "any",
+  "spanish": "ninguna"
+ },
+ {
+  "lesson": 8,
+  "rank": 142,
+  "english": "as",
+  "spanish": "como"
+ },
+ {
+  "lesson": 8,
+  "rank": 143,
+  "english": "better",
+  "spanish": "mejor"
+ },
+ {
+  "lesson": 8,
+  "rank": 144,
+  "english": "cold",
+  "spanish": "frío"
+ },
+ {
+  "lesson": 8,
+  "rank": 145,
+  "english": "come",
+  "spanish": "ven"
+ },
+ {
+  "lesson": 8,
+  "rank": 146,
+  "english": "doctor",
+  "spanish": "médico"
+ },
+ {
+  "lesson": 8,
+  "rank": 147,
+  "english": "find",
+  "spanish": "encontrar"
+ },
+ {
+  "lesson": 8,
+  "rank": 148,
+  "english": "game",
+  "spanish": "juego"
+ },
+ {
+  "lesson": 8,
+  "rank": 149,
+  "english": "idea",
+  "spanish": "idea"
+ },
+ {
+  "lesson": 8,
+  "rank": 150,
+  "english": "kind",
+  "spanish": "tipo"
+ },
+ {
+  "lesson": 8,
+  "rank": 151,
+  "english": "live (v)",
+  "spanish": "En Vivo"
+ },
+ {
+  "lesson": 8,
+  "rank": 152,
+  "english": "make",
+  "spanish": "hacer"
+ },
+ {
+  "lesson": 8,
+  "rank": 153,
+  "english": "peace",
+  "spanish": "paz"
+ },
+ {
+  "lesson": 8,
+  "rank": 154,
+  "english": "popular",
+  "spanish": "popular"
+ },
+ {
+  "lesson": 8,
+  "rank": 155,
+  "english": "right",
+  "spanish": "derecho"
+ },
+ {
+  "lesson": 8,
+  "rank": 156,
+  "english": "small",
+  "spanish": "pequeña"
+ },
+ {
+  "lesson": 8,
+  "rank": 157,
+  "english": "so",
+  "spanish": "entonces"
+ },
+ {
+  "lesson": 8,
+  "rank": 158,
+  "english": "some",
+  "spanish": "algunos"
+ },
+ {
+  "lesson": 8,
+  "rank": 159,
+  "english": "there",
+  "spanish": "allí"
+ },
+ {
+  "lesson": 8,
+  "rank": 160,
+  "english": "wait",
+  "spanish": "Espere"
+ },
+ {
+  "lesson": 9,
+  "rank": 161,
+  "english": "again",
+  "spanish": "otra vez"
+ },
+ {
+  "lesson": 9,
+  "rank": 162,
+  "english": "back",
+  "spanish": "espalda"
+ },
+ {
+  "lesson": 9,
+  "rank": 163,
+  "english": "could",
+  "spanish": "podría"
+ },
+ {
+  "lesson": 9,
+  "rank": 164,
+  "english": "document",
+  "spanish": "documento"
+ },
+ {
+  "lesson": 9,
+  "rank": 165,
+  "english": "egg",
+  "spanish": "huevo"
+ },
+ {
+  "lesson": 9,
+  "rank": 166,
+  "english": "fire",
+  "spanish": "fuego"
+ },
+ {
+  "lesson": 9,
+  "rank": 167,
+  "english": "give",
+  "spanish": "dar"
+ },
+ {
+  "lesson": 9,
+  "rank": 168,
+  "english": "chance",
+  "spanish": "oportunidad"
+ },
+ {
+  "lesson": 9,
+  "rank": 169,
+  "english": "information",
+  "spanish": "información"
+ },
+ {
+  "lesson": 9,
+  "rank": 170,
+  "english": "light",
+  "spanish": "ligero"
+ },
+ {
+  "lesson": 9,
+  "rank": 171,
+  "english": "may",
+  "spanish": "mayo"
+ },
+ {
+  "lesson": 9,
+  "rank": 172,
+  "english": "often",
+  "spanish": "a menudo"
+ },
+ {
+  "lesson": 9,
+  "rank": 173,
+  "english": "prefer",
+  "spanish": "preferir"
+ },
+ {
+  "lesson": 9,
+  "rank": 174,
+  "english": "put",
+  "spanish": "poner"
+ },
+ {
+  "lesson": 9,
+  "rank": 175,
+  "english": "red",
+  "spanish": "rojo"
+ },
+ {
+  "lesson": 9,
+  "rank": 176,
+  "english": "stone",
+  "spanish": "Roca"
+ },
+ {
+  "lesson": 9,
+  "rank": 177,
+  "english": "such",
+  "spanish": "tal"
+ },
+ {
+  "lesson": 9,
+  "rank": 178,
+  "english": "think",
+  "spanish": "pensar"
+ },
+ {
+  "lesson": 9,
+  "rank": 179,
+  "english": "understand",
+  "spanish": "entender"
+ },
+ {
+  "lesson": 9,
+  "rank": 180,
+  "english": "visit",
+  "spanish": "visitar"
+ },
+ {
+  "lesson": 10,
+  "rank": 181,
+  "english": "around",
+  "spanish": "alrededor"
+ },
+ {
+  "lesson": 10,
+  "rank": 182,
+  "english": "best",
+  "spanish": "mejor"
+ },
+ {
+  "lesson": 10,
+  "rank": 183,
+  "english": "call",
+  "spanish": "llamada"
+ },
+ {
+  "lesson": 10,
+  "rank": 184,
+  "english": "cut",
+  "spanish": "cortar"
+ },
+ {
+  "lesson": 10,
+  "rank": 185,
+  "english": "dinner",
+  "spanish": "cena"
+ },
+ {
+  "lesson": 10,
+  "rank": 186,
+  "english": "down",
+  "spanish": "abajo"
+ },
+ {
+  "lesson": 10,
+  "rank": 187,
+  "english": "explain",
+  "spanish": "explique"
+ },
+ {
+  "lesson": 10,
+  "rank": 188,
+  "english": "get",
+  "spanish": "obtener"
+ },
+ {
+  "lesson": 10,
+  "rank": 189,
+  "english": "interesting",
+  "spanish": "interesante"
+ },
+ {
+  "lesson": 10,
+  "rank": 190,
+  "english": "long",
+  "spanish": "largo"
+ },
+ {
+  "lesson": 10,
+  "rank": 191,
+  "english": "move",
+  "spanish": "moverse"
+ },
+ {
+  "lesson": 10,
+  "rank": 192,
+  "english": "out",
+  "spanish": "afuera"
+ },
+ {
+  "lesson": 10,
+  "rank": 193,
+  "english": "page",
+  "spanish": "página"
+ },
+ {
+  "lesson": 10,
+  "rank": 194,
+  "english": "reach",
+  "spanish": "alcanzar"
+ },
+ {
+  "lesson": 10,
+  "rank": 195,
+  "english": "rest",
+  "spanish": "descanso"
+ },
+ {
+  "lesson": 10,
+  "rank": 196,
+  "english": "set",
+  "spanish": "conjunto"
+ },
+ {
+  "lesson": 10,
+  "rank": 197,
+  "english": "should",
+  "spanish": "debería"
+ },
+ {
+  "lesson": 10,
+  "rank": 198,
+  "english": "stand",
+  "spanish": "estar"
+ },
+ {
+  "lesson": 10,
+  "rank": 199,
+  "english": "time",
+  "spanish": "hora"
+ },
+ {
+  "lesson": 10,
+  "rank": 200,
+  "english": "up",
+  "spanish": "arriba"
+ },
+ {
+  "lesson": 11,
+  "rank": 201,
+  "english": "age",
+  "spanish": "años"
+ },
+ {
+  "lesson": 11,
+  "rank": 202,
+  "english": "because",
+  "spanish": "porque"
+ },
+ {
+  "lesson": 11,
+  "rank": 203,
+  "english": "big",
+  "spanish": "grande"
+ },
+ {
+  "lesson": 11,
+  "rank": 204,
+  "english": "camera",
+  "spanish": "cámara"
+ },
+ {
+  "lesson": 11,
+  "rank": 205,
+  "english": "city",
+  "spanish": "ciudad"
+ },
+ {
+  "lesson": 11,
+  "rank": 206,
+  "english": "dress",
+  "spanish": "vestir"
+ },
+ {
+  "lesson": 11,
+  "rank": 207,
+  "english": "evening",
+  "spanish": "noche"
+ },
+ {
+  "lesson": 11,
+  "rank": 208,
+  "english": "free",
+  "spanish": "gratis"
+ },
+ {
+  "lesson": 11,
+  "rank": 209,
+  "english": "have",
+  "spanish": "tener"
+ },
+ {
+  "lesson": 11,
+  "rank": 210,
+  "english": "ill",
+  "spanish": "enfermo"
+ },
+ {
+  "lesson": 11,
+  "rank": 211,
+  "english": "like",
+  "spanish": "me gusta"
+ },
+ {
+  "lesson": 11,
+  "rank": 212,
+  "english": "mother",
+  "spanish": "madre"
+ },
+ {
+  "lesson": 11,
+  "rank": 213,
+  "english": "old",
+  "spanish": "antiguo"
+ },
+ {
+  "lesson": 11,
+  "rank": 214,
+  "english": "police",
+  "spanish": "policía"
+ },
+ {
+  "lesson": 11,
+  "rank": 215,
+  "english": "remember",
+  "spanish": "recuerda"
+ },
+ {
+  "lesson": 11,
+  "rank": 216,
+  "english": "street",
+  "spanish": "calle"
+ },
+ {
+  "lesson": 11,
+  "rank": 217,
+  "english": "study",
+  "spanish": "estudiar"
+ },
+ {
+  "lesson": 11,
+  "rank": 218,
+  "english": "teacher",
+  "spanish": "profesor"
+ },
+ {
+  "lesson": 11,
+  "rank": 219,
+  "english": "voice",
+  "spanish": "voz"
+ },
+ {
+  "lesson": 11,
+  "rank": 220,
+  "english": "water",
+  "spanish": "agua"
+ },
+ {
+  "lesson": 12,
+  "rank": 221,
+  "english": "also",
+  "spanish": "además"
+ },
+ {
+  "lesson": 12,
+  "rank": 222,
+  "english": "box",
+  "spanish": "caja"
+ },
+ {
+  "lesson": 12,
+  "rank": 223,
+  "english": "class",
+  "spanish": "clase"
+ },
+ {
+  "lesson": 12,
+  "rank": 224,
+  "english": "difficult",
+  "spanish": "difícil"
+ },
+ {
+  "lesson": 12,
+  "rank": 225,
+  "english": "drive",
+  "spanish": "conducir"
+ },
+ {
+  "lesson": 12,
+  "rank": 226,
+  "english": "food",
+  "spanish": "comida"
+ },
+ {
+  "lesson": 12,
+  "rank": 227,
+  "english": "great",
+  "spanish": "estupendo"
+ },
+ {
+  "lesson": 12,
+  "rank": 228,
+  "english": "happy",
+  "spanish": "feliz"
+ },
+ {
+  "lesson": 12,
+  "rank": 229,
+  "english": "change",
+  "spanish": "cambio"
+ },
+ {
+  "lesson": 12,
+  "rank": 230,
+  "english": "juice",
+  "spanish": "jugo"
+ },
+ {
+  "lesson": 12,
+  "rank": 231,
+  "english": "meet",
+  "spanish": "reunirse"
+ },
+ {
+  "lesson": 12,
+  "rank": 232,
+  "english": "need",
+  "spanish": "necesitar"
+ },
+ {
+  "lesson": 12,
+  "rank": 233,
+  "english": "pretty",
+  "spanish": "bonita"
+ },
+ {
+  "lesson": 12,
+  "rank": 234,
+  "english": "quite",
+  "spanish": "bastante"
+ },
+ {
+  "lesson": 12,
+  "rank": 235,
+  "english": "real",
+  "spanish": "real"
+ },
+ {
+  "lesson": 12,
+  "rank": 236,
+  "english": "sad",
+  "spanish": "triste"
+ },
+ {
+  "lesson": 12,
+  "rank": 237,
+  "english": "spring",
+  "spanish": "primavera"
+ },
+ {
+  "lesson": 12,
+  "rank": 238,
+  "english": "star",
+  "spanish": "estrella"
+ },
+ {
+  "lesson": 12,
+  "rank": 239,
+  "english": "take",
+  "spanish": "tomar"
+ },
+ {
+  "lesson": 12,
+  "rank": 240,
+  "english": "yes",
+  "spanish": "si"
+ },
+ {
+  "lesson": 13,
+  "rank": 241,
+  "english": "action",
+  "spanish": "acción"
+ },
+ {
+  "lesson": 13,
+  "rank": 242,
+  "english": "alone",
+  "spanish": "solo"
+ },
+ {
+  "lesson": 13,
+  "rank": 243,
+  "english": "breakfast",
+  "spanish": "desayuno"
+ },
+ {
+  "lesson": 13,
+  "rank": 244,
+  "english": "continue",
+  "spanish": "Seguir"
+ },
+ {
+  "lesson": 13,
+  "rank": 245,
+  "english": "dead",
+  "spanish": "muerto"
+ },
+ {
+  "lesson": 13,
+  "rank": 246,
+  "english": "enjoy",
+  "spanish": "disfrutar"
+ },
+ {
+  "lesson": 13,
+  "rank": 247,
+  "english": "full",
+  "spanish": "lleno"
+ },
+ {
+  "lesson": 13,
+  "rank": 248,
+  "english": "garden",
+  "spanish": "jardín"
+ },
+ {
+  "lesson": 13,
+  "rank": 249,
+  "english": "house",
+  "spanish": "casa"
+ },
+ {
+  "lesson": 13,
+  "rank": 250,
+  "english": "journey",
+  "spanish": "viaje"
+ },
+ {
+  "lesson": 13,
+  "rank": 251,
+  "english": "much",
+  "spanish": "mucho"
+ },
+ {
+  "lesson": 13,
+  "rank": 252,
+  "english": "nothing",
+  "spanish": "nada"
+ },
+ {
+  "lesson": 13,
+  "rank": 253,
+  "english": "phone",
+  "spanish": "teléfono"
+ },
+ {
+  "lesson": 13,
+  "rank": 254,
+  "english": "price",
+  "spanish": "precio"
+ },
+ {
+  "lesson": 13,
+  "rank": 255,
+  "english": "result",
+  "spanish": "resultado"
+ },
+ {
+  "lesson": 13,
+  "rank": 256,
+  "english": "sister",
+  "spanish": "hermana"
+ },
+ {
+  "lesson": 13,
+  "rank": 257,
+  "english": "sun",
+  "spanish": "Dom"
+ },
+ {
+  "lesson": 13,
+  "rank": 258,
+  "english": "tell",
+  "spanish": "contar"
+ },
+ {
+  "lesson": 13,
+  "rank": 259,
+  "english": "view",
+  "spanish": "ver"
+ },
+ {
+  "lesson": 13,
+  "rank": 260,
+  "english": "with",
+  "spanish": "con"
+ },
+ {
+  "lesson": 14,
+  "rank": 261,
+  "english": "against",
+  "spanish": "en contra"
+ },
+ {
+  "lesson": 14,
+  "rank": 262,
+  "english": "bus",
+  "spanish": "autobús"
+ },
+ {
+  "lesson": 14,
+  "rank": 263,
+  "english": "company",
+  "spanish": "empresa"
+ },
+ {
+  "lesson": 14,
+  "rank": 264,
+  "english": "desert (n)",
+  "spanish": "Desierto"
+ },
+ {
+  "lesson": 14,
+  "rank": 265,
+  "english": "expensive",
+  "spanish": "costoso"
+ },
+ {
+  "lesson": 14,
+  "rank": 266,
+  "english": "flower",
+  "spanish": "flor"
+ },
+ {
+  "lesson": 14,
+  "rank": 267,
+  "english": "green",
+  "spanish": "verde"
+ },
+ {
+  "lesson": 14,
+  "rank": 268,
+  "english": "church",
+  "spanish": "Iglesia"
+ },
+ {
+  "lesson": 14,
+  "rank": 269,
+  "english": "impossible",
+  "spanish": "imposible"
+ },
+ {
+  "lesson": 14,
+  "rank": 270,
+  "english": "leave",
+  "spanish": "salir"
+ },
+ {
+  "lesson": 14,
+  "rank": 271,
+  "english": "month",
+  "spanish": "mes"
+ },
+ {
+  "lesson": 14,
+  "rank": 272,
+  "english": "on",
+  "spanish": "en"
+ },
+ {
+  "lesson": 14,
+  "rank": 273,
+  "english": "plan",
+  "spanish": "plan"
+ },
+ {
+  "lesson": 14,
+  "rank": 274,
+  "english": "possible",
+  "spanish": "posible"
+ },
+ {
+  "lesson": 14,
+  "rank": 275,
+  "english": "return",
+  "spanish": "regreso"
+ },
+ {
+  "lesson": 14,
+  "rank": 276,
+  "english": "save",
+  "spanish": "salvar"
+ },
+ {
+  "lesson": 14,
+  "rank": 277,
+  "english": "sea",
+  "spanish": "mar"
+ },
+ {
+  "lesson": 14,
+  "rank": 278,
+  "english": "something",
+  "spanish": "alguna cosa"
+ },
+ {
+  "lesson": 14,
+  "rank": 279,
+  "english": "together",
+  "spanish": "juntos"
+ },
+ {
+  "lesson": 14,
+  "rank": 280,
+  "english": "woman",
+  "spanish": "mujer"
+ },
+ {
+  "lesson": 15,
+  "rank": 281,
+  "english": "anything",
+  "spanish": "cualquier cosa"
+ },
+ {
+  "lesson": 15,
+  "rank": 282,
+  "english": "army",
+  "spanish": "Ejército"
+ },
+ {
+  "lesson": 15,
+  "rank": 283,
+  "english": "bad",
+  "spanish": "malo"
+ },
+ {
+  "lesson": 15,
+  "rank": 284,
+  "english": "cover",
+  "spanish": "cubrir"
+ },
+ {
+  "lesson": 15,
+  "rank": 285,
+  "english": "culture",
+  "spanish": "cultura"
+ },
+ {
+  "lesson": 15,
+  "rank": 286,
+  "english": "decision",
+  "spanish": "decisión"
+ },
+ {
+  "lesson": 15,
+  "rank": 287,
+  "english": "example",
+  "spanish": "ejemplo"
+ },
+ {
+  "lesson": 15,
+  "rank": 288,
+  "english": "feel",
+  "spanish": "sensación"
+ },
+ {
+  "lesson": 15,
+  "rank": 289,
+  "english": "how",
+  "spanish": "cómo"
+ },
+ {
+  "lesson": 15,
+  "rank": 290,
+  "english": "island",
+  "spanish": "isla"
+ },
+ {
+  "lesson": 15,
+  "rank": 291,
+  "english": "member",
+  "spanish": "miembro"
+ },
+ {
+  "lesson": 15,
+  "rank": 292,
+  "english": "next",
+  "spanish": "siguiente"
+ },
+ {
+  "lesson": 15,
+  "rank": 293,
+  "english": "position",
+  "spanish": "posición"
+ },
+ {
+  "lesson": 15,
+  "rank": 294,
+  "english": "present (adj)",
+  "spanish": "presente"
+ },
+ {
+  "lesson": 15,
+  "rank": 295,
+  "english": "record (n)",
+  "spanish": "grabar"
+ },
+ {
+  "lesson": 15,
+  "rank": 296,
+  "english": "sleep",
+  "spanish": "dormir"
+ },
+ {
+  "lesson": 15,
+  "rank": 297,
+  "english": "sweet",
+  "spanish": "dulce"
+ },
+ {
+  "lesson": 15,
+  "rank": 298,
+  "english": "try",
+  "spanish": "tratar"
+ },
+ {
+  "lesson": 15,
+  "rank": 299,
+  "english": "under",
+  "spanish": "debajo"
+ },
+ {
+  "lesson": 15,
+  "rank": 300,
+  "english": "world",
+  "spanish": "mundo"
+ },
+ {
+  "lesson": 16,
+  "rank": 301,
+  "english": "after",
+  "spanish": "después"
+ },
+ {
+  "lesson": 16,
+  "rank": 302,
+  "english": "bed",
+  "spanish": "cama"
+ },
+ {
+  "lesson": 16,
+  "rank": 303,
+  "english": "buy",
+  "spanish": "comprar"
+ },
+ {
+  "lesson": 16,
+  "rank": 304,
+  "english": "catch",
+  "spanish": "captura"
+ },
+ {
+  "lesson": 16,
+  "rank": 305,
+  "english": "corner",
+  "spanish": "esquina"
+ },
+ {
+  "lesson": 16,
+  "rank": 306,
+  "english": "distance",
+  "spanish": "distancia"
+ },
+ {
+  "lesson": 16,
+  "rank": 307,
+  "english": "education",
+  "spanish": "educación"
+ },
+ {
+  "lesson": 16,
+  "rank": 308,
+  "english": "fast",
+  "spanish": "rápido"
+ },
+ {
+  "lesson": 16,
+  "rank": 309,
+  "english": "here",
+  "spanish": "aquí"
+ },
+ {
+  "lesson": 16,
+  "rank": 310,
+  "english": "interest",
+  "spanish": "interesar"
+ },
+ {
+  "lesson": 16,
+  "rank": 311,
+  "english": "letter",
+  "spanish": "letra"
+ },
+ {
+  "lesson": 16,
+  "rank": 312,
+  "english": "never",
+  "spanish": "Nunca"
+ },
+ {
+  "lesson": 16,
+  "rank": 313,
+  "english": "part",
+  "spanish": "parte"
+ },
+ {
+  "lesson": 16,
+  "rank": 314,
+  "english": "president",
+  "spanish": "presidente"
+ },
+ {
+  "lesson": 16,
+  "rank": 315,
+  "english": "round",
+  "spanish": "redondo"
+ },
+ {
+  "lesson": 16,
+  "rank": 316,
+  "english": "several",
+  "spanish": "varios"
+ },
+ {
+  "lesson": 16,
+  "rank": 317,
+  "english": "sound",
+  "spanish": "sonido"
+ },
+ {
+  "lesson": 16,
+  "rank": 318,
+  "english": "story",
+  "spanish": "historia"
+ },
+ {
+  "lesson": 16,
+  "rank": 319,
+  "english": "talk",
+  "spanish": "hablar"
+ },
+ {
+  "lesson": 16,
+  "rank": 320,
+  "english": "week",
+  "spanish": "semana"
+ },
+ {
+  "lesson": 17,
+  "rank": 321,
+  "english": "almost",
+  "spanish": "casi"
+ },
+ {
+  "lesson": 17,
+  "rank": 322,
+  "english": "bread",
+  "spanish": "pan de molde"
+ },
+ {
+  "lesson": 17,
+  "rank": 323,
+  "english": "control",
+  "spanish": "controlar"
+ },
+ {
+  "lesson": 17,
+  "rank": 324,
+  "english": "dear",
+  "spanish": "querido"
+ },
+ {
+  "lesson": 17,
+  "rank": 325,
+  "english": "every",
+  "spanish": "cada"
+ },
+ {
+  "lesson": 17,
+  "rank": 326,
+  "english": "few",
+  "spanish": "pocos"
+ },
+ {
+  "lesson": 17,
+  "rank": 327,
+  "english": "gold",
+  "spanish": "oro"
+ },
+ {
+  "lesson": 17,
+  "rank": 328,
+  "english": "chief",
+  "spanish": "jefe"
+ },
+ {
+  "lesson": 17,
+  "rank": 329,
+  "english": "invite",
+  "spanish": "invitación"
+ },
+ {
+  "lesson": 17,
+  "rank": 330,
+  "english": "late",
+  "spanish": "tarde"
+ },
+ {
+  "lesson": 17,
+  "rank": 331,
+  "english": "most",
+  "spanish": "más"
+ },
+ {
+  "lesson": 17,
+  "rank": 332,
+  "english": "only",
+  "spanish": "solamente"
+ },
+ {
+  "lesson": 17,
+  "rank": 333,
+  "english": "product",
+  "spanish": "producto"
+ },
+ {
+  "lesson": 17,
+  "rank": 334,
+  "english": "public",
+  "spanish": "público"
+ },
+ {
+  "lesson": 17,
+  "rank": 335,
+  "english": "receive",
+  "spanish": "recibir"
+ },
+ {
+  "lesson": 17,
+  "rank": 336,
+  "english": "sorry",
+  "spanish": "lo siento"
+ },
+ {
+  "lesson": 17,
+  "rank": 337,
+  "english": "strong",
+  "spanish": "fuerte"
+ },
+ {
+  "lesson": 17,
+  "rank": 338,
+  "english": "then",
+  "spanish": "luego"
+ },
+ {
+  "lesson": 17,
+  "rank": 339,
+  "english": "too",
+  "spanish": "también"
+ },
+ {
+  "lesson": 17,
+  "rank": 340,
+  "english": "way",
+  "spanish": "camino"
+ },
+ {
+  "lesson": 18,
+  "rank": 341,
+  "english": "across",
+  "spanish": "a través de"
+ },
+ {
+  "lesson": 18,
+  "rank": 342,
+  "english": "art",
+  "spanish": "Arte"
+ },
+ {
+  "lesson": 18,
+  "rank": 343,
+  "english": "bring",
+  "spanish": "traer"
+ },
+ {
+  "lesson": 18,
+  "rank": 344,
+  "english": "carry",
+  "spanish": "llevar"
+ },
+ {
+  "lesson": 18,
+  "rank": 345,
+  "english": "confirm",
+  "spanish": "confirmar"
+ },
+ {
+  "lesson": 18,
+  "rank": 346,
+  "english": "die",
+  "spanish": "morir"
+ },
+ {
+  "lesson": 18,
+  "rank": 347,
+  "english": "east",
+  "spanish": "este"
+ },
+ {
+  "lesson": 18,
+  "rank": 348,
+  "english": "group",
+  "spanish": "grupo"
+ },
+ {
+  "lesson": 18,
+  "rank": 349,
+  "english": "hope",
+  "spanish": "esperanza"
+ },
+ {
+  "lesson": 18,
+  "rank": 350,
+  "english": "industry",
+  "spanish": "industria"
+ },
+ {
+  "lesson": 18,
+  "rank": 351,
+  "english": "look",
+  "spanish": "Mira"
+ },
+ {
+  "lesson": 18,
+  "rank": 352,
+  "english": "must",
+  "spanish": "debe"
+ },
+ {
+  "lesson": 18,
+  "rank": 353,
+  "english": "own",
+  "spanish": "propio"
+ },
+ {
+  "lesson": 18,
+  "rank": 354,
+  "english": "personal",
+  "spanish": "personal"
+ },
+ {
+  "lesson": 18,
+  "rank": 355,
+  "english": "reason",
+  "spanish": "razón"
+ },
+ {
+  "lesson": 18,
+  "rank": 356,
+  "english": "service",
+  "spanish": "Servicio"
+ },
+ {
+  "lesson": 18,
+  "rank": 357,
+  "english": "shall",
+  "spanish": "deberá"
+ },
+ {
+  "lesson": 18,
+  "rank": 358,
+  "english": "stay",
+  "spanish": "permanecer"
+ },
+ {
+  "lesson": 18,
+  "rank": 359,
+  "english": "their",
+  "spanish": "su"
+ },
+ {
+  "lesson": 18,
+  "rank": 360,
+  "english": "wife",
+  "spanish": "esposa"
+ },
+ {
+  "lesson": 19,
+  "rank": 361,
+  "english": "away",
+  "spanish": "lejos"
+ },
+ {
+  "lesson": 19,
+  "rank": 362,
+  "english": "beautiful",
+  "spanish": "hermoso"
+ },
+ {
+  "lesson": 19,
+  "rank": 363,
+  "english": "care",
+  "spanish": "cuidado"
+ },
+ {
+  "lesson": 19,
+  "rank": 364,
+  "english": "cost",
+  "spanish": "costo"
+ },
+ {
+  "lesson": 19,
+  "rank": 365,
+  "english": "deep",
+  "spanish": "profundo"
+ },
+ {
+  "lesson": 19,
+  "rank": 366,
+  "english": "enough",
+  "spanish": "suficiente"
+ },
+ {
+  "lesson": 19,
+  "rank": 367,
+  "english": "fight",
+  "spanish": "lucha"
+ },
+ {
+  "lesson": 19,
+  "rank": 368,
+  "english": "garage",
+  "spanish": "garaje"
+ },
+ {
+  "lesson": 19,
+  "rank": 369,
+  "english": "into",
+  "spanish": "dentro"
+ },
+ {
+  "lesson": 19,
+  "rank": 370,
+  "english": "keep",
+  "spanish": "mantener"
+ },
+ {
+  "lesson": 19,
+  "rank": 371,
+  "english": "miss",
+  "spanish": "pierda"
+ },
+ {
+  "lesson": 19,
+  "rank": 372,
+  "english": "other",
+  "spanish": "otro"
+ },
+ {
+  "lesson": 19,
+  "rank": 373,
+  "english": "player",
+  "spanish": "jugador"
+ },
+ {
+  "lesson": 19,
+  "rank": 374,
+  "english": "rather",
+  "spanish": "más bien"
+ },
+ {
+  "lesson": 19,
+  "rank": 375,
+  "english": "remain",
+  "spanish": "permanecer"
+ },
+ {
+  "lesson": 19,
+  "rank": 376,
+  "english": "side",
+  "spanish": "lado"
+ },
+ {
+  "lesson": 19,
+  "rank": 377,
+  "english": "south",
+  "spanish": "sur"
+ },
+ {
+  "lesson": 19,
+  "rank": 378,
+  "english": "true",
+  "spanish": "verdadero"
+ },
+ {
+  "lesson": 19,
+  "rank": 379,
+  "english": "use",
+  "spanish": "utilizar"
+ },
+ {
+  "lesson": 19,
+  "rank": 380,
+  "english": "who",
+  "spanish": "quién"
+ },
+ {
+  "lesson": 20,
+  "rank": 381,
+  "english": "already",
+  "spanish": "ya"
+ },
+ {
+  "lesson": 20,
+  "rank": 382,
+  "english": "become",
+  "spanish": "volverse"
+ },
+ {
+  "lesson": 20,
+  "rank": 383,
+  "english": "cause",
+  "spanish": "porque"
+ },
+ {
+  "lesson": 20,
+  "rank": 384,
+  "english": "certain",
+  "spanish": "cierto"
+ },
+ {
+  "lesson": 20,
+  "rank": 385,
+  "english": "describe",
+  "spanish": "describir"
+ },
+ {
+  "lesson": 20,
+  "rank": 386,
+  "english": "dry",
+  "spanish": "seco"
+ },
+ {
+  "lesson": 20,
+  "rank": 387,
+  "english": "expect",
+  "spanish": "esperar"
+ },
+ {
+  "lesson": 20,
+  "rank": 388,
+  "english": "fact",
+  "spanish": "hecho"
+ },
+ {
+  "lesson": 20,
+  "rank": 389,
+  "english": "hard",
+  "spanish": "difícil"
+ },
+ {
+  "lesson": 20,
+  "rank": 390,
+  "english": "include",
+  "spanish": "incluir"
+ },
+ {
+  "lesson": 20,
+  "rank": 391,
+  "english": "let",
+  "spanish": "dejar"
+ },
+ {
+  "lesson": 20,
+  "rank": 392,
+  "english": "moment",
+  "spanish": "momento"
+ },
+ {
+  "lesson": 20,
+  "rank": 393,
+  "english": "power",
+  "spanish": "poder"
+ },
+ {
+  "lesson": 20,
+  "rank": 394,
+  "english": "provide",
+  "spanish": "proporcionar"
+ },
+ {
+  "lesson": 20,
+  "rank": 395,
+  "english": "report",
+  "spanish": "reporte"
+ },
+ {
+  "lesson": 20,
+  "rank": 396,
+  "english": "seat",
+  "spanish": "asiento"
+ },
+ {
+  "lesson": 20,
+  "rank": 397,
+  "english": "single",
+  "spanish": "soltero"
+ },
+ {
+  "lesson": 20,
+  "rank": 398,
+  "english": "system",
+  "spanish": "sistema"
+ },
+ {
+  "lesson": 20,
+  "rank": 399,
+  "english": "through",
+  "spanish": "mediante"
+ },
+ {
+  "lesson": 20,
+  "rank": 400,
+  "english": "which",
+  "spanish": "cual"
+ },
+ {
+  "lesson": 21,
+  "rank": 401,
+  "english": "apple",
+  "spanish": "manzana"
+ },
+ {
+  "lesson": 21,
+  "rank": 402,
+  "english": "blue",
+  "spanish": "azul"
+ },
+ {
+  "lesson": 21,
+  "rank": 403,
+  "english": "clock",
+  "spanish": "reloj"
+ },
+ {
+  "lesson": 21,
+  "rank": 404,
+  "english": "colour",
+  "spanish": "color"
+ },
+ {
+  "lesson": 21,
+  "rank": 405,
+  "english": "different",
+  "spanish": "diferente"
+ },
+ {
+  "lesson": 21,
+  "rank": 406,
+  "english": "earth",
+  "spanish": "tierra"
+ },
+ {
+  "lesson": 21,
+  "rank": 407,
+  "english": "film",
+  "spanish": "película"
+ },
+ {
+  "lesson": 21,
+  "rank": 408,
+  "english": "glad",
+  "spanish": "alegre"
+ },
+ {
+  "lesson": 21,
+  "rank": 409,
+  "english": "hour",
+  "spanish": "hora"
+ },
+ {
+  "lesson": 21,
+  "rank": 410,
+  "english": "just",
+  "spanish": "sólo"
+ },
+ {
+  "lesson": 21,
+  "rank": 411,
+  "english": "love",
+  "spanish": "amor"
+ },
+ {
+  "lesson": 21,
+  "rank": 412,
+  "english": "number",
+  "spanish": "número"
+ },
+ {
+  "lesson": 21,
+  "rank": 413,
+  "english": "pencil",
+  "spanish": "lápiz"
+ },
+ {
+  "lesson": 21,
+  "rank": 414,
+  "english": "quick",
+  "spanish": "rápido"
+ },
+ {
+  "lesson": 21,
+  "rank": 415,
+  "english": "rain",
+  "spanish": "lluvia"
+ },
+ {
+  "lesson": 21,
+  "rank": 416,
+  "english": "simple",
+  "spanish": "simple"
+ },
+ {
+  "lesson": 21,
+  "rank": 417,
+  "english": "summer",
+  "spanish": "verano"
+ },
+ {
+  "lesson": 21,
+  "rank": 418,
+  "english": "town",
+  "spanish": "pueblo"
+ },
+ {
+  "lesson": 21,
+  "rank": 419,
+  "english": "tree",
+  "spanish": "árbol"
+ },
+ {
+  "lesson": 21,
+  "rank": 420,
+  "english": "window",
+  "spanish": "ventana"
+ },
+ {
+  "lesson": 22,
+  "rank": 421,
+  "english": "address",
+  "spanish": "habla a"
+ },
+ {
+  "lesson": 22,
+  "rank": 422,
+  "english": "building",
+  "spanish": "edificio"
+ },
+ {
+  "lesson": 22,
+  "rank": 423,
+  "english": "computer",
+  "spanish": "computadora"
+ },
+ {
+  "lesson": 22,
+  "rank": 424,
+  "english": "cross",
+  "spanish": "cruzar"
+ },
+ {
+  "lesson": 22,
+  "rank": 425,
+  "english": "desk",
+  "spanish": "escritorio"
+ },
+ {
+  "lesson": 22,
+  "rank": 426,
+  "english": "ear",
+  "spanish": "oreja"
+ },
+ {
+  "lesson": 22,
+  "rank": 427,
+  "english": "fish",
+  "spanish": "pez"
+ },
+ {
+  "lesson": 22,
+  "rank": 428,
+  "english": "glass",
+  "spanish": "vaso"
+ },
+ {
+  "lesson": 22,
+  "rank": 429,
+  "english": "ice",
+  "spanish": "hielo"
+ },
+ {
+  "lesson": 22,
+  "rank": 430,
+  "english": "key",
+  "spanish": "llave"
+ },
+ {
+  "lesson": 22,
+  "rank": 431,
+  "english": "minute (n)",
+  "spanish": "minuto"
+ },
+ {
+  "lesson": 22,
+  "rank": 432,
+  "english": "office",
+  "spanish": "oficina"
+ },
+ {
+  "lesson": 22,
+  "rank": 433,
+  "english": "parent",
+  "spanish": "padre"
+ },
+ {
+  "lesson": 22,
+  "rank": 434,
+  "english": "post",
+  "spanish": "enviar"
+ },
+ {
+  "lesson": 22,
+  "rank": 435,
+  "english": "rock",
+  "spanish": "rock"
+ },
+ {
+  "lesson": 22,
+  "rank": 436,
+  "english": "search",
+  "spanish": "buscar"
+ },
+ {
+  "lesson": 22,
+  "rank": 437,
+  "english": "sport",
+  "spanish": "deporte"
+ },
+ {
+  "lesson": 22,
+  "rank": 438,
+  "english": "tea",
+  "spanish": "té"
+ },
+ {
+  "lesson": 22,
+  "rank": 439,
+  "english": "valley",
+  "spanish": "Valle"
+ },
+ {
+  "lesson": 22,
+  "rank": 440,
+  "english": "walk",
+  "spanish": "caminar"
+ },
+ {
+  "lesson": 23,
+  "rank": 441,
+  "english": "airport",
+  "spanish": "aeropuerto"
+ },
+ {
+  "lesson": 23,
+  "rank": 442,
+  "english": "baby",
+  "spanish": "bebé"
+ },
+ {
+  "lesson": 23,
+  "rank": 443,
+  "english": "card",
+  "spanish": "tarjeta"
+ },
+ {
+  "lesson": 23,
+  "rank": 444,
+  "english": "central",
+  "spanish": "central"
+ },
+ {
+  "lesson": 23,
+  "rank": 445,
+  "english": "direction",
+  "spanish": "dirección"
+ },
+ {
+  "lesson": 23,
+  "rank": 446,
+  "english": "dollar",
+  "spanish": "dólar"
+ },
+ {
+  "lesson": 23,
+  "rank": 447,
+  "english": "fruit",
+  "spanish": "Fruta"
+ },
+ {
+  "lesson": 23,
+  "rank": 448,
+  "english": "gift",
+  "spanish": "regalo"
+ },
+ {
+  "lesson": 23,
+  "rank": 449,
+  "english": "high",
+  "spanish": "alto"
+ },
+ {
+  "lesson": 23,
+  "rank": 450,
+  "english": "illness",
+  "spanish": "enfermedad"
+ },
+ {
+  "lesson": 23,
+  "rank": 451,
+  "english": "milk",
+  "spanish": "Leche"
+ },
+ {
+  "lesson": 23,
+  "rank": 452,
+  "english": "not",
+  "spanish": "no"
+ },
+ {
+  "lesson": 23,
+  "rank": 453,
+  "english": "piece",
+  "spanish": "pedazo"
+ },
+ {
+  "lesson": 23,
+  "rank": 454,
+  "english": "protect",
+  "spanish": "proteger"
+ },
+ {
+  "lesson": 23,
+  "rank": 455,
+  "english": "race",
+  "spanish": "raza"
+ },
+ {
+  "lesson": 23,
+  "rank": 456,
+  "english": "since",
+  "spanish": "ya que"
+ },
+ {
+  "lesson": 23,
+  "rank": 457,
+  "english": "slow",
+  "spanish": "lento"
+ },
+ {
+  "lesson": 23,
+  "rank": 458,
+  "english": "smile",
+  "spanish": "sonreír"
+ },
+ {
+  "lesson": 23,
+  "rank": 459,
+  "english": "ticket",
+  "spanish": "boleto"
+ },
+ {
+  "lesson": 23,
+  "rank": 460,
+  "english": "well",
+  "spanish": "bien"
+ },
+ {
+  "lesson": 24,
+  "rank": 461,
+  "english": "accident",
+  "spanish": "accidente"
+ },
+ {
+  "lesson": 24,
+  "rank": 462,
+  "english": "blood",
+  "spanish": "sangre"
+ },
+ {
+  "lesson": 24,
+  "rank": 463,
+  "english": "business",
+  "spanish": "negocio"
+ },
+ {
+  "lesson": 24,
+  "rank": 464,
+  "english": "during",
+  "spanish": "durante"
+ },
+ {
+  "lesson": 24,
+  "rank": 465,
+  "english": "even",
+  "spanish": "incluso"
+ },
+ {
+  "lesson": 24,
+  "rank": 466,
+  "english": "floor",
+  "spanish": "suelo"
+ },
+ {
+  "lesson": 24,
+  "rank": 467,
+  "english": "general",
+  "spanish": "general"
+ },
+ {
+  "lesson": 24,
+  "rank": 468,
+  "english": "choose",
+  "spanish": "escoger"
+ },
+ {
+  "lesson": 24,
+  "rank": 469,
+  "english": "inform",
+  "spanish": "informar"
+ },
+ {
+  "lesson": 24,
+  "rank": 470,
+  "english": "little",
+  "spanish": "pequeño"
+ },
+ {
+  "lesson": 24,
+  "rank": 471,
+  "english": "meeting",
+  "spanish": "reunión"
+ },
+ {
+  "lesson": 24,
+  "rank": 472,
+  "english": "order",
+  "spanish": "orden"
+ },
+ {
+  "lesson": 24,
+  "rank": 473,
+  "english": "party",
+  "spanish": "fiesta"
+ },
+ {
+  "lesson": 24,
+  "rank": 474,
+  "english": "pink",
+  "spanish": "rosado"
+ },
+ {
+  "lesson": 24,
+  "rank": 475,
+  "english": "reply",
+  "spanish": "respuesta"
+ },
+ {
+  "lesson": 24,
+  "rank": 476,
+  "english": "snow",
+  "spanish": "nieve"
+ },
+ {
+  "lesson": 24,
+  "rank": 477,
+  "english": "sugar",
+  "spanish": "azúcar"
+ },
+ {
+  "lesson": 24,
+  "rank": 478,
+  "english": "travel",
+  "spanish": "viaje"
+ },
+ {
+  "lesson": 24,
+  "rank": 479,
+  "english": "virus",
+  "spanish": "virus"
+ },
+ {
+  "lesson": 24,
+  "rank": 480,
+  "english": "watch",
+  "spanish": "reloj"
+ },
+ {
+  "lesson": 25,
+  "rank": 481,
+  "english": "another",
+  "spanish": "otro"
+ },
+ {
+  "lesson": 25,
+  "rank": 482,
+  "english": "believe",
+  "spanish": "creer"
+ },
+ {
+  "lesson": 25,
+  "rank": 483,
+  "english": "both",
+  "spanish": "ambos"
+ },
+ {
+  "lesson": 25,
+  "rank": 484,
+  "english": "crazy",
+  "spanish": "loca"
+ },
+ {
+  "lesson": 25,
+  "rank": 485,
+  "english": "cup",
+  "spanish": "taza"
+ },
+ {
+  "lesson": 25,
+  "rank": 486,
+  "english": "decide",
+  "spanish": "decidir"
+ },
+ {
+  "lesson": 25,
+  "rank": 487,
+  "english": "ever",
+  "spanish": "nunca"
+ },
+ {
+  "lesson": 25,
+  "rank": 488,
+  "english": "field",
+  "spanish": "campo"
+ },
+ {
+  "lesson": 25,
+  "rank": 489,
+  "english": "heart",
+  "spanish": "corazón"
+ },
+ {
+  "lesson": 25,
+  "rank": 490,
+  "english": "imagine",
+  "spanish": "imagina"
+ },
+ {
+  "lesson": 25,
+  "rank": 491,
+  "english": "line",
+  "spanish": "línea"
+ },
+ {
+  "lesson": 25,
+  "rank": 492,
+  "english": "meat",
+  "spanish": "carne"
+ },
+ {
+  "lesson": 25,
+  "rank": 493,
+  "english": "over",
+  "spanish": "encima"
+ },
+ {
+  "lesson": 25,
+  "rank": 494,
+  "english": "pull",
+  "spanish": "Halar"
+ },
+ {
+  "lesson": 25,
+  "rank": 495,
+  "english": "ring",
+  "spanish": "anillo"
+ },
+ {
+  "lesson": 25,
+  "rank": 496,
+  "english": "sell",
+  "spanish": "vender"
+ },
+ {
+  "lesson": 25,
+  "rank": 497,
+  "english": "similar",
+  "spanish": "similar"
+ },
+ {
+  "lesson": 25,
+  "rank": 498,
+  "english": "speed",
+  "spanish": "velocidad"
+ },
+ {
+  "lesson": 25,
+  "rank": 499,
+  "english": "than",
+  "spanish": "que"
+ },
+ {
+  "lesson": 25,
+  "rank": 500,
+  "english": "your",
+  "spanish": "tu"
+ },
+ {
+  "lesson": 26,
+  "rank": 501,
+  "english": "above",
+  "spanish": "encima"
+ },
+ {
+  "lesson": 26,
+  "rank": 502,
+  "english": "begin",
+  "spanish": "empezar"
+ },
+ {
+  "lesson": 26,
+  "rank": 503,
+  "english": "century",
+  "spanish": "siglo"
+ },
+ {
+  "lesson": 26,
+  "rank": 504,
+  "english": "consider",
+  "spanish": "considerar"
+ },
+ {
+  "lesson": 26,
+  "rank": 505,
+  "english": "dangerous",
+  "spanish": "peligroso"
+ },
+ {
+  "lesson": 26,
+  "rank": 506,
+  "english": "dark",
+  "spanish": "oscuro"
+ },
+ {
+  "lesson": 26,
+  "rank": 507,
+  "english": "exchange",
+  "spanish": "intercambiar"
+ },
+ {
+  "lesson": 26,
+  "rank": 508,
+  "english": "government",
+  "spanish": "gobierno"
+ },
+ {
+  "lesson": 26,
+  "rank": 509,
+  "english": "hear",
+  "spanish": "oír"
+ },
+ {
+  "lesson": 26,
+  "rank": 510,
+  "english": "jump",
+  "spanish": "saltar"
+ },
+ {
+  "lesson": 26,
+  "rank": 511,
+  "english": "material",
+  "spanish": "material"
+ },
+ {
+  "lesson": 26,
+  "rank": 512,
+  "english": "near",
+  "spanish": "cerca"
+ },
+ {
+  "lesson": 26,
+  "rank": 513,
+  "english": "past",
+  "spanish": "pasado"
+ },
+ {
+  "lesson": 26,
+  "rank": 514,
+  "english": "produce",
+  "spanish": "Produce"
+ },
+ {
+  "lesson": 26,
+  "rank": 515,
+  "english": "remove",
+  "spanish": "eliminar"
+ },
+ {
+  "lesson": 26,
+  "rank": 516,
+  "english": "secret",
+  "spanish": "secreto"
+ },
+ {
+  "lesson": 26,
+  "rank": 517,
+  "english": "song",
+  "spanish": "canción"
+ },
+ {
+  "lesson": 26,
+  "rank": 518,
+  "english": "television",
+  "spanish": "televisión"
+ },
+ {
+  "lesson": 26,
+  "rank": 519,
+  "english": "value",
+  "spanish": "valor"
+ },
+ {
+  "lesson": 26,
+  "rank": 520,
+  "english": "when",
+  "spanish": "cuando"
+ },
+ {
+  "lesson": 27,
+  "rank": 521,
+  "english": "arm",
+  "spanish": "brazo"
+ },
+ {
+  "lesson": 27,
+  "rank": 522,
+  "english": "behind",
+  "spanish": "detrás"
+ },
+ {
+  "lesson": 27,
+  "rank": 523,
+  "english": "case",
+  "spanish": "caso"
+ },
+ {
+  "lesson": 27,
+  "rank": 524,
+  "english": "collect",
+  "spanish": "recoger"
+ },
+ {
+  "lesson": 27,
+  "rank": 525,
+  "english": "draw",
+  "spanish": "dibujar"
+ },
+ {
+  "lesson": 27,
+  "rank": 526,
+  "english": "examine",
+  "spanish": "examinar"
+ },
+ {
+  "lesson": 27,
+  "rank": 527,
+  "english": "fall",
+  "spanish": "otoño"
+ },
+ {
+  "lesson": 27,
+  "rank": 528,
+  "english": "grow",
+  "spanish": "crecer"
+ },
+ {
+  "lesson": 27,
+  "rank": 529,
+  "english": "immediately",
+  "spanish": "inmediatamente"
+ },
+ {
+  "lesson": 27,
+  "rank": 530,
+  "english": "low",
+  "spanish": "bajo"
+ },
+ {
+  "lesson": 27,
+  "rank": 531,
+  "english": "mind",
+  "spanish": "mente"
+ },
+ {
+  "lesson": 27,
+  "rank": 532,
+  "english": "off",
+  "spanish": "apagado"
+ },
+ {
+  "lesson": 27,
+  "rank": 533,
+  "english": "pass",
+  "spanish": "pasar"
+ },
+ {
+  "lesson": 27,
+  "rank": 534,
+  "english": "radio",
+  "spanish": "radio"
+ },
+ {
+  "lesson": 27,
+  "rank": 535,
+  "english": "shoe",
+  "spanish": "zapato"
+ },
+ {
+  "lesson": 27,
+  "rank": 536,
+  "english": "station",
+  "spanish": "estación"
+ },
+ {
+  "lesson": 27,
+  "rank": 537,
+  "english": "sure",
+  "spanish": "Por supuesto"
+ },
+ {
+  "lesson": 27,
+  "rank": 538,
+  "english": "test",
+  "spanish": "prueba"
+ },
+ {
+  "lesson": 27,
+  "rank": 539,
+  "english": "usual",
+  "spanish": "usual"
+ },
+ {
+  "lesson": 27,
+  "rank": 540,
+  "english": "while",
+  "spanish": "mientras"
+ },
+ {
+  "lesson": 28,
+  "rank": 541,
+  "english": "ago",
+  "spanish": "hace"
+ },
+ {
+  "lesson": 28,
+  "rank": 542,
+  "english": "along",
+  "spanish": "a lo largo"
+ },
+ {
+  "lesson": 28,
+  "rank": 543,
+  "english": "bear",
+  "spanish": "oso"
+ },
+ {
+  "lesson": 28,
+  "rank": 544,
+  "english": "condition",
+  "spanish": "condición"
+ },
+ {
+  "lesson": 28,
+  "rank": 545,
+  "english": "direct",
+  "spanish": "directo"
+ },
+ {
+  "lesson": 28,
+  "rank": 546,
+  "english": "edge",
+  "spanish": "borde"
+ },
+ {
+  "lesson": 28,
+  "rank": 547,
+  "english": "fine",
+  "spanish": "multa"
+ },
+ {
+  "lesson": 28,
+  "rank": 548,
+  "english": "half",
+  "spanish": "medio"
+ },
+ {
+  "lesson": 28,
+  "rank": 549,
+  "english": "chicken",
+  "spanish": "pollo"
+ },
+ {
+  "lesson": 28,
+  "rank": 550,
+  "english": "increase",
+  "spanish": "incrementar"
+ },
+ {
+  "lesson": 28,
+  "rank": 551,
+  "english": "magazine",
+  "spanish": "revista"
+ },
+ {
+  "lesson": 28,
+  "rank": 552,
+  "english": "nature",
+  "spanish": "naturaleza"
+ },
+ {
+  "lesson": 28,
+  "rank": 553,
+  "english": "plate",
+  "spanish": "plato"
+ },
+ {
+  "lesson": 28,
+  "rank": 554,
+  "english": "poor",
+  "spanish": "pobre"
+ },
+ {
+  "lesson": 28,
+  "rank": 555,
+  "english": "respect",
+  "spanish": "el respeto"
+ },
+ {
+  "lesson": 28,
+  "rank": 556,
+  "english": "sharp",
+  "spanish": "agudo"
+ },
+ {
+  "lesson": 28,
+  "rank": 557,
+  "english": "sometimes",
+  "spanish": "a veces"
+ },
+ {
+  "lesson": 28,
+  "rank": 558,
+  "english": "still",
+  "spanish": "todavía"
+ },
+ {
+  "lesson": 28,
+  "rank": 559,
+  "english": "tall",
+  "spanish": "alto"
+ },
+ {
+  "lesson": 28,
+  "rank": 560,
+  "english": "would",
+  "spanish": "haría"
+ },
+ {
+  "lesson": 29,
+  "rank": 561,
+  "english": "add",
+  "spanish": "añadir"
+ },
+ {
+  "lesson": 29,
+  "rank": 562,
+  "english": "among",
+  "spanish": "entre"
+ },
+ {
+  "lesson": 29,
+  "rank": 563,
+  "english": "built",
+  "spanish": "construido"
+ },
+ {
+  "lesson": 29,
+  "rank": 564,
+  "english": "common",
+  "spanish": "común"
+ },
+ {
+  "lesson": 29,
+  "rank": 565,
+  "english": "depend",
+  "spanish": "depender"
+ },
+ {
+  "lesson": 29,
+  "rank": 566,
+  "english": "early",
+  "spanish": "temprano"
+ },
+ {
+  "lesson": 29,
+  "rank": 567,
+  "english": "fly",
+  "spanish": "volar"
+ },
+ {
+  "lesson": 29,
+  "rank": 568,
+  "english": "happen",
+  "spanish": "ocurrir"
+ },
+ {
+  "lesson": 29,
+  "rank": 569,
+  "english": "check",
+  "spanish": "cheque"
+ },
+ {
+  "lesson": 29,
+  "rank": 570,
+  "english": "introduce",
+  "spanish": "introducir"
+ },
+ {
+  "lesson": 29,
+  "rank": 571,
+  "english": "less",
+  "spanish": "Menos"
+ },
+ {
+  "lesson": 29,
+  "rank": 572,
+  "english": "mark",
+  "spanish": "marca"
+ },
+ {
+  "lesson": 29,
+  "rank": 573,
+  "english": "patient",
+  "spanish": "paciente"
+ },
+ {
+  "lesson": 29,
+  "rank": 574,
+  "english": "perhaps",
+  "spanish": "quizás"
+ },
+ {
+  "lesson": 29,
+  "rank": 575,
+  "english": "rise",
+  "spanish": "subir"
+ },
+ {
+  "lesson": 29,
+  "rank": 576,
+  "english": "sense",
+  "spanish": "sentido"
+ },
+ {
+  "lesson": 29,
+  "rank": 577,
+  "english": "short",
+  "spanish": "corto"
+ },
+ {
+  "lesson": 29,
+  "rank": 578,
+  "english": "state",
+  "spanish": "estado"
+ },
+ {
+  "lesson": 29,
+  "rank": 579,
+  "english": "turn",
+  "spanish": "giro"
+ },
+ {
+  "lesson": 29,
+  "rank": 580,
+  "english": "will",
+  "spanish": "será"
+ },
+ {
+  "lesson": 30,
+  "rank": 581,
+  "english": "act",
+  "spanish": "Actuar"
+ },
+ {
+  "lesson": 30,
+  "rank": 582,
+  "english": "appear",
+  "spanish": "Aparecer"
+ },
+ {
+  "lesson": 30,
+  "rank": 583,
+  "english": "break",
+  "spanish": "romper"
+ },
+ {
+  "lesson": 30,
+  "rank": 584,
+  "english": "course",
+  "spanish": "curso"
+ },
+ {
+  "lesson": 30,
+  "rank": 585,
+  "english": "court",
+  "spanish": "Corte"
+ },
+ {
+  "lesson": 30,
+  "rank": 586,
+  "english": "discuss",
+  "spanish": "discutir"
+ },
+ {
+  "lesson": 30,
+  "rank": 587,
+  "english": "effect",
+  "spanish": "efecto"
+ },
+ {
+  "lesson": 30,
+  "rank": 588,
+  "english": "form",
+  "spanish": "formar"
+ },
+ {
+  "lesson": 30,
+  "rank": 589,
+  "english": "hold",
+  "spanish": "sostener"
+ },
+ {
+  "lesson": 30,
+  "rank": 590,
+  "english": "insect",
+  "spanish": "insecto"
+ },
+ {
+  "lesson": 30,
+  "rank": 591,
+  "english": "mean",
+  "spanish": "media"
+ },
+ {
+  "lesson": 30,
+  "rank": 592,
+  "english": "once",
+  "spanish": "una vez"
+ },
+ {
+  "lesson": 30,
+  "rank": 593,
+  "english": "purpose",
+  "spanish": "propósito"
+ },
+ {
+  "lesson": 30,
+  "rank": 594,
+  "english": "really",
+  "spanish": "De Verdad"
+ },
+ {
+  "lesson": 30,
+  "rank": 595,
+  "english": "ride",
+  "spanish": "paseo"
+ },
+ {
+  "lesson": 30,
+  "rank": 596,
+  "english": "situation",
+  "spanish": "situación"
+ },
+ {
+  "lesson": 30,
+  "rank": 597,
+  "english": "success",
+  "spanish": "éxito"
+ },
+ {
+  "lesson": 30,
+  "rank": 598,
+  "english": "though",
+  "spanish": "aunque"
+ },
+ {
+  "lesson": 30,
+  "rank": 599,
+  "english": "upon",
+  "spanish": "sobre"
+ },
+ {
+  "lesson": 30,
+  "rank": 600,
+  "english": "war",
+  "spanish": "guerra"
+ },
+ {
+  "lesson": 31,
+  "rank": 601,
+  "english": "afternoon",
+  "spanish": "tarde"
+ },
+ {
+  "lesson": 31,
+  "rank": 602,
+  "english": "busy",
+  "spanish": "ocupado"
+ },
+ {
+  "lesson": 31,
+  "rank": 603,
+  "english": "coffee",
+  "spanish": "café"
+ },
+ {
+  "lesson": 31,
+  "rank": 604,
+  "english": "detail",
+  "spanish": "detalle"
+ },
+ {
+  "lesson": 31,
+  "rank": 605,
+  "english": "especially",
+  "spanish": "especialmente"
+ },
+ {
+  "lesson": 31,
+  "rank": 606,
+  "english": "finish",
+  "spanish": "terminar"
+ },
+ {
+  "lesson": 31,
+  "rank": 607,
+  "english": "ground",
+  "spanish": "suelo"
+ },
+ {
+  "lesson": 31,
+  "rank": 608,
+  "english": "holiday",
+  "spanish": "fiesta"
+ },
+ {
+  "lesson": 31,
+  "rank": 609,
+  "english": "choice",
+  "spanish": "elección"
+ },
+ {
+  "lesson": 31,
+  "rank": 610,
+  "english": "kitchen",
+  "spanish": "cocina"
+ },
+ {
+  "lesson": 31,
+  "rank": 611,
+  "english": "lesson",
+  "spanish": "lección"
+ },
+ {
+  "lesson": 31,
+  "rank": 612,
+  "english": "music",
+  "spanish": "música"
+ },
+ {
+  "lesson": 31,
+  "rank": 613,
+  "english": "orange",
+  "spanish": "naranja"
+ },
+ {
+  "lesson": 31,
+  "rank": 614,
+  "english": "perfect (adj)",
+  "spanish": "Perfecto"
+ },
+ {
+  "lesson": 31,
+  "rank": 615,
+  "english": "request",
+  "spanish": "solicitud"
+ },
+ {
+  "lesson": 31,
+  "rank": 616,
+  "english": "season",
+  "spanish": "temporada"
+ },
+ {
+  "lesson": 31,
+  "rank": 617,
+  "english": "sick",
+  "spanish": "enfermo"
+ },
+ {
+  "lesson": 31,
+  "rank": 618,
+  "english": "tomorrow",
+  "spanish": "mañana"
+ },
+ {
+  "lesson": 31,
+  "rank": 619,
+  "english": "welcome",
+  "spanish": "bienvenidos"
+ },
+ {
+  "lesson": 31,
+  "rank": 620,
+  "english": "yesterday",
+  "spanish": "ayer"
+ },
+ {
+  "lesson": 32,
+  "rank": 621,
+  "english": "agree",
+  "spanish": "de acuerdo"
+ },
+ {
+  "lesson": 32,
+  "rank": 622,
+  "english": "bridge",
+  "spanish": "puente"
+ },
+ {
+  "lesson": 32,
+  "rank": 623,
+  "english": "cake",
+  "spanish": "pastel"
+ },
+ {
+  "lesson": 32,
+  "rank": 624,
+  "english": "customer",
+  "spanish": "cliente"
+ },
+ {
+  "lesson": 32,
+  "rank": 625,
+  "english": "date",
+  "spanish": "fecha"
+ },
+ {
+  "lesson": 32,
+  "rank": 626,
+  "english": "enter",
+  "spanish": "entrar"
+ },
+ {
+  "lesson": 32,
+  "rank": 627,
+  "english": "future",
+  "spanish": "futuro"
+ },
+ {
+  "lesson": 32,
+  "rank": 628,
+  "english": "gentleman",
+  "spanish": "Caballero"
+ },
+ {
+  "lesson": 32,
+  "rank": 629,
+  "english": "hair",
+  "spanish": "pelo"
+ },
+ {
+  "lesson": 32,
+  "rank": 630,
+  "english": "image",
+  "spanish": "imagen"
+ },
+ {
+  "lesson": 32,
+  "rank": 631,
+  "english": "language",
+  "spanish": "idioma"
+ },
+ {
+  "lesson": 32,
+  "rank": 632,
+  "english": "market",
+  "spanish": "mercado"
+ },
+ {
+  "lesson": 32,
+  "rank": 633,
+  "english": "plane",
+  "spanish": "avión"
+ },
+ {
+  "lesson": 32,
+  "rank": 634,
+  "english": "private",
+  "spanish": "privado"
+ },
+ {
+  "lesson": 32,
+  "rank": 635,
+  "english": "restaurant",
+  "spanish": "restaurante"
+ },
+ {
+  "lesson": 32,
+  "rank": 636,
+  "english": "size",
+  "spanish": "Talla"
+ },
+ {
+  "lesson": 32,
+  "rank": 637,
+  "english": "sky",
+  "spanish": "cielo"
+ },
+ {
+  "lesson": 32,
+  "rank": 638,
+  "english": "smart",
+  "spanish": "inteligente"
+ },
+ {
+  "lesson": 32,
+  "rank": 639,
+  "english": "thank",
+  "spanish": "gracias"
+ },
+ {
+  "lesson": 32,
+  "rank": 640,
+  "english": "weather",
+  "spanish": "clima"
+ },
+ {
+  "lesson": 33,
+  "rank": 641,
+  "english": "actor",
+  "spanish": "actor"
+ },
+ {
+  "lesson": 33,
+  "rank": 642,
+  "english": "bottle",
+  "spanish": "botella"
+ },
+ {
+  "lesson": 33,
+  "rank": 643,
+  "english": "cloth",
+  "spanish": "paño"
+ },
+ {
+  "lesson": 33,
+  "rank": 644,
+  "english": "coat",
+  "spanish": "Saco"
+ },
+ {
+  "lesson": 33,
+  "rank": 645,
+  "english": "destroy",
+  "spanish": "destruir"
+ },
+ {
+  "lesson": 33,
+  "rank": 646,
+  "english": "everywhere",
+  "spanish": "En todas partes"
+ },
+ {
+  "lesson": 33,
+  "rank": 647,
+  "english": "finger",
+  "spanish": "dedo"
+ },
+ {
+  "lesson": 33,
+  "rank": 648,
+  "english": "guide",
+  "spanish": "guía"
+ },
+ {
+  "lesson": 33,
+  "rank": 649,
+  "english": "improve",
+  "spanish": "mejorar"
+ },
+ {
+  "lesson": 33,
+  "rank": 650,
+  "english": "knife",
+  "spanish": "cuchillo"
+ },
+ {
+  "lesson": 33,
+  "rank": 651,
+  "english": "large",
+  "spanish": "grande"
+ },
+ {
+  "lesson": 33,
+  "rank": 652,
+  "english": "mistake",
+  "spanish": "Error"
+ },
+ {
+  "lesson": 33,
+  "rank": 653,
+  "english": "ocean",
+  "spanish": "Oceano"
+ },
+ {
+  "lesson": 33,
+  "rank": 654,
+  "english": "plant",
+  "spanish": "planta"
+ },
+ {
+  "lesson": 33,
+  "rank": 655,
+  "english": "repeat",
+  "spanish": "repetir"
+ },
+ {
+  "lesson": 33,
+  "rank": 656,
+  "english": "salt",
+  "spanish": "sal"
+ },
+ {
+  "lesson": 33,
+  "rank": 657,
+  "english": "special",
+  "spanish": "especial"
+ },
+ {
+  "lesson": 33,
+  "rank": 658,
+  "english": "teach",
+  "spanish": "enseñar"
+ },
+ {
+  "lesson": 33,
+  "rank": 659,
+  "english": "uncle",
+  "spanish": "tío"
+ },
+ {
+  "lesson": 33,
+  "rank": 660,
+  "english": "winter",
+  "spanish": "invierno"
+ },
+ {
+  "lesson": 34,
+  "rank": 661,
+  "english": "angry",
+  "spanish": "enojado"
+ },
+ {
+  "lesson": 34,
+  "rank": 662,
+  "english": "article",
+  "spanish": "artículo"
+ },
+ {
+  "lesson": 34,
+  "rank": 663,
+  "english": "build",
+  "spanish": "construir"
+ },
+ {
+  "lesson": 34,
+  "rank": 664,
+  "english": "dirty",
+  "spanish": "sucio"
+ },
+ {
+  "lesson": 34,
+  "rank": 665,
+  "english": "except",
+  "spanish": "excepto"
+ },
+ {
+  "lesson": 34,
+  "rank": 666,
+  "english": "famous",
+  "spanish": "famoso"
+ },
+ {
+  "lesson": 34,
+  "rank": 667,
+  "english": "gas",
+  "spanish": "gas"
+ },
+ {
+  "lesson": 34,
+  "rank": 668,
+  "english": "hotel",
+  "spanish": "hotel"
+ },
+ {
+  "lesson": 34,
+  "rank": 669,
+  "english": "cheap",
+  "spanish": "barato"
+ },
+ {
+  "lesson": 34,
+  "rank": 670,
+  "english": "interview",
+  "spanish": "entrevista"
+ },
+ {
+  "lesson": 34,
+  "rank": 671,
+  "english": "moon",
+  "spanish": "Luna"
+ },
+ {
+  "lesson": 34,
+  "rank": 672,
+  "english": "nice",
+  "spanish": "bonito"
+ },
+ {
+  "lesson": 34,
+  "rank": 673,
+  "english": "prepare",
+  "spanish": "preparar"
+ },
+ {
+  "lesson": 34,
+  "rank": 674,
+  "english": "prison",
+  "spanish": "prisión"
+ },
+ {
+  "lesson": 34,
+  "rank": 675,
+  "english": "rice",
+  "spanish": "arroz"
+ },
+ {
+  "lesson": 34,
+  "rank": 676,
+  "english": "seem",
+  "spanish": "parecer"
+ },
+ {
+  "lesson": 34,
+  "rank": 677,
+  "english": "skirt",
+  "spanish": "falda"
+ },
+ {
+  "lesson": 34,
+  "rank": 678,
+  "english": "strange",
+  "spanish": "extraño"
+ },
+ {
+  "lesson": 34,
+  "rank": 679,
+  "english": "train",
+  "spanish": "tren"
+ },
+ {
+  "lesson": 34,
+  "rank": 680,
+  "english": "warm",
+  "spanish": "calentar"
+ },
+ {
+  "lesson": 35,
+  "rank": 681,
+  "english": "account",
+  "spanish": "cuenta"
+ },
+ {
+  "lesson": 35,
+  "rank": 682,
+  "english": "bird",
+  "spanish": "pájaro"
+ },
+ {
+  "lesson": 35,
+  "rank": 683,
+  "english": "cloud",
+  "spanish": "nube"
+ },
+ {
+  "lesson": 35,
+  "rank": 684,
+  "english": "comfortable",
+  "spanish": "cómodo"
+ },
+ {
+  "lesson": 35,
+  "rank": 685,
+  "english": "damage",
+  "spanish": "dañar"
+ },
+ {
+  "lesson": 35,
+  "rank": 686,
+  "english": "dust",
+  "spanish": "polvo"
+ },
+ {
+  "lesson": 35,
+  "rank": 687,
+  "english": "exercise",
+  "spanish": "ejercicio"
+ },
+ {
+  "lesson": 35,
+  "rank": 688,
+  "english": "favourite",
+  "spanish": "favorito"
+ },
+ {
+  "lesson": 35,
+  "rank": 689,
+  "english": "hospital",
+  "spanish": "hospital"
+ },
+ {
+  "lesson": 35,
+  "rank": 690,
+  "english": "joke",
+  "spanish": "broma"
+ },
+ {
+  "lesson": 35,
+  "rank": 691,
+  "english": "message",
+  "spanish": "mensaje"
+ },
+ {
+  "lesson": 35,
+  "rank": 692,
+  "english": "night",
+  "spanish": "noche"
+ },
+ {
+  "lesson": 35,
+  "rank": 693,
+  "english": "paint",
+  "spanish": "pintar"
+ },
+ {
+  "lesson": 35,
+  "rank": 694,
+  "english": "pleasure",
+  "spanish": "Placer"
+ },
+ {
+  "lesson": 35,
+  "rank": 695,
+  "english": "relationship",
+  "spanish": "relación"
+ },
+ {
+  "lesson": 35,
+  "rank": 696,
+  "english": "science",
+  "spanish": "Ciencias"
+ },
+ {
+  "lesson": 35,
+  "rank": 697,
+  "english": "serious",
+  "spanish": "grave"
+ },
+ {
+  "lesson": 35,
+  "rank": 698,
+  "english": "spend",
+  "spanish": "gastar"
+ },
+ {
+  "lesson": 35,
+  "rank": 699,
+  "english": "tired",
+  "spanish": "cansado"
+ },
+ {
+  "lesson": 35,
+  "rank": 700,
+  "english": "wrong",
+  "spanish": "incorrecto"
+ },
+ {
+  "lesson": 36,
+  "rank": 701,
+  "english": "amount",
+  "spanish": "cantidad"
+ },
+ {
+  "lesson": 36,
+  "rank": 702,
+  "english": "bank",
+  "spanish": "banco"
+ },
+ {
+  "lesson": 36,
+  "rank": 703,
+  "english": "brown",
+  "spanish": "marrón"
+ },
+ {
+  "lesson": 36,
+  "rank": 704,
+  "english": "crowd",
+  "spanish": "multitud"
+ },
+ {
+  "lesson": 36,
+  "rank": 705,
+  "english": "deal",
+  "spanish": "acuerdo"
+ },
+ {
+  "lesson": 36,
+  "rank": 706,
+  "english": "engine",
+  "spanish": "motor"
+ },
+ {
+  "lesson": 36,
+  "rank": 707,
+  "english": "follow",
+  "spanish": "seguir"
+ },
+ {
+  "lesson": 36,
+  "rank": 708,
+  "english": "chocolate",
+  "spanish": "chocolate"
+ },
+ {
+  "lesson": 36,
+  "rank": 709,
+  "english": "individual",
+  "spanish": "individual"
+ },
+ {
+  "lesson": 36,
+  "rank": 710,
+  "english": "left",
+  "spanish": "izquierda"
+ },
+ {
+  "lesson": 36,
+  "rank": 711,
+  "english": "meal",
+  "spanish": "comida"
+ },
+ {
+  "lesson": 36,
+  "rank": 712,
+  "english": "oil",
+  "spanish": "petróleo"
+ },
+ {
+  "lesson": 36,
+  "rank": 713,
+  "english": "pain",
+  "spanish": "dolor"
+ },
+ {
+  "lesson": 36,
+  "rank": 714,
+  "english": "probably",
+  "spanish": "probablemente"
+ },
+ {
+  "lesson": 36,
+  "rank": 715,
+  "english": "replace",
+  "spanish": "reemplazar"
+ },
+ {
+  "lesson": 36,
+  "rank": 716,
+  "english": "society",
+  "spanish": "sociedad"
+ },
+ {
+  "lesson": 36,
+  "rank": 717,
+  "english": "square",
+  "spanish": "cuadrado"
+ },
+ {
+  "lesson": 36,
+  "rank": 718,
+  "english": "step",
+  "spanish": "paso"
+ },
+ {
+  "lesson": 36,
+  "rank": 719,
+  "english": "temperature",
+  "spanish": "temperatura"
+ },
+ {
+  "lesson": 36,
+  "rank": 720,
+  "english": "university",
+  "spanish": "Universidad"
+ },
+ {
+  "lesson": 37,
+  "rank": 721,
+  "english": "accept",
+  "spanish": "aceptar"
+ },
+ {
+  "lesson": 37,
+  "rank": 722,
+  "english": "advance",
+  "spanish": "avanzar"
+ },
+ {
+  "lesson": 37,
+  "rank": 723,
+  "english": "bag",
+  "spanish": "bolso"
+ },
+ {
+  "lesson": 37,
+  "rank": 724,
+  "english": "captain",
+  "spanish": "capitán"
+ },
+ {
+  "lesson": 37,
+  "rank": 725,
+  "english": "centre",
+  "spanish": "centrar"
+ },
+ {
+  "lesson": 37,
+  "rank": 726,
+  "english": "demand",
+  "spanish": "demanda"
+ },
+ {
+  "lesson": 37,
+  "rank": 727,
+  "english": "enemy",
+  "spanish": "enemigo"
+ },
+ {
+  "lesson": 37,
+  "rank": 728,
+  "english": "factory",
+  "spanish": "fábrica"
+ },
+ {
+  "lesson": 37,
+  "rank": 729,
+  "english": "hungry",
+  "spanish": "hambriento"
+ },
+ {
+  "lesson": 37,
+  "rank": 730,
+  "english": "illegal",
+  "spanish": "ilegal"
+ },
+ {
+  "lesson": 37,
+  "rank": 731,
+  "english": "law",
+  "spanish": "ley"
+ },
+ {
+  "lesson": 37,
+  "rank": 732,
+  "english": "nose",
+  "spanish": "nariz"
+ },
+ {
+  "lesson": 37,
+  "rank": 733,
+  "english": "petrol",
+  "spanish": "gasolina"
+ },
+ {
+  "lesson": 37,
+  "rank": 734,
+  "english": "proud",
+  "spanish": "orgulloso"
+ },
+ {
+  "lesson": 37,
+  "rank": 735,
+  "english": "responsible",
+  "spanish": "responsable"
+ },
+ {
+  "lesson": 37,
+  "rank": 736,
+  "english": "store",
+  "spanish": "Tienda"
+ },
+ {
+  "lesson": 37,
+  "rank": 737,
+  "english": "successful",
+  "spanish": "exitoso"
+ },
+ {
+  "lesson": 37,
+  "rank": 738,
+  "english": "swim",
+  "spanish": "nadar"
+ },
+ {
+  "lesson": 37,
+  "rank": 739,
+  "english": "top",
+  "spanish": "parte superior"
+ },
+ {
+  "lesson": 37,
+  "rank": 740,
+  "english": "win",
+  "spanish": "ganar"
+ },
+ {
+  "lesson": 38,
+  "rank": 741,
+  "english": "available",
+  "spanish": "disponible"
+ },
+ {
+  "lesson": 38,
+  "rank": 742,
+  "english": "boat",
+  "spanish": "bote"
+ },
+ {
+  "lesson": 38,
+  "rank": 743,
+  "english": "borrow",
+  "spanish": "pedir prestado"
+ },
+ {
+  "lesson": 38,
+  "rank": 744,
+  "english": "coast",
+  "spanish": "costa"
+ },
+ {
+  "lesson": 38,
+  "rank": 745,
+  "english": "cream",
+  "spanish": "crema"
+ },
+ {
+  "lesson": 38,
+  "rank": 746,
+  "english": "design",
+  "spanish": "diseño"
+ },
+ {
+  "lesson": 38,
+  "rank": 747,
+  "english": "expression",
+  "spanish": "expresión"
+ },
+ {
+  "lesson": 38,
+  "rank": 748,
+  "english": "farm",
+  "spanish": "granja"
+ },
+ {
+  "lesson": 38,
+  "rank": 749,
+  "english": "history",
+  "spanish": "historia"
+ },
+ {
+  "lesson": 38,
+  "rank": 750,
+  "english": "injure",
+  "spanish": "lesionar"
+ },
+ {
+  "lesson": 38,
+  "rank": 751,
+  "english": "map",
+  "spanish": "mapa"
+ },
+ {
+  "lesson": 38,
+  "rank": 752,
+  "english": "obtain",
+  "spanish": "obtener"
+ },
+ {
+  "lesson": 38,
+  "rank": 753,
+  "english": "peaceful",
+  "spanish": "pacífico"
+ },
+ {
+  "lesson": 38,
+  "rank": 754,
+  "english": "practise",
+  "spanish": "práctica"
+ },
+ {
+  "lesson": 38,
+  "rank": 755,
+  "english": "recently",
+  "spanish": "recientemente"
+ },
+ {
+  "lesson": 38,
+  "rank": 756,
+  "english": "shape",
+  "spanish": "forma"
+ },
+ {
+  "lesson": 38,
+  "rank": 757,
+  "english": "silver",
+  "spanish": "plata"
+ },
+ {
+  "lesson": 38,
+  "rank": 758,
+  "english": "smoke",
+  "spanish": "fumar"
+ },
+ {
+  "lesson": 38,
+  "rank": 759,
+  "english": "touch",
+  "spanish": "toque"
+ },
+ {
+  "lesson": 38,
+  "rank": 760,
+  "english": "wash",
+  "spanish": "lavar"
+ },
+ {
+  "lesson": 39,
+  "rank": 761,
+  "english": "advantage",
+  "spanish": "ventaja"
+ },
+ {
+  "lesson": 39,
+  "rank": 762,
+  "english": "attack",
+  "spanish": "ataque"
+ },
+ {
+  "lesson": 39,
+  "rank": 763,
+  "english": "butter",
+  "spanish": "mantequilla"
+ },
+ {
+  "lesson": 39,
+  "rank": 764,
+  "english": "club",
+  "spanish": "club"
+ },
+ {
+  "lesson": 39,
+  "rank": 765,
+  "english": "college",
+  "spanish": "Universidad"
+ },
+ {
+  "lesson": 39,
+  "rank": 766,
+  "english": "degree",
+  "spanish": "la licenciatura"
+ },
+ {
+  "lesson": 39,
+  "rank": 767,
+  "english": "escape",
+  "spanish": "escapar"
+ },
+ {
+  "lesson": 39,
+  "rank": 768,
+  "english": "gate",
+  "spanish": "portón"
+ },
+ {
+  "lesson": 39,
+  "rank": 769,
+  "english": "independent",
+  "spanish": "independiente"
+ },
+ {
+  "lesson": 39,
+  "rank": 770,
+  "english": "listen",
+  "spanish": "escucha"
+ },
+ {
+  "lesson": 39,
+  "rank": 771,
+  "english": "marry",
+  "spanish": "casar"
+ },
+ {
+  "lesson": 39,
+  "rank": 772,
+  "english": "object",
+  "spanish": "objeto"
+ },
+ {
+  "lesson": 39,
+  "rank": 773,
+  "english": "path",
+  "spanish": "camino"
+ },
+ {
+  "lesson": 39,
+  "rank": 774,
+  "english": "quiet",
+  "spanish": "tranquilo"
+ },
+ {
+  "lesson": 39,
+  "rank": 775,
+  "english": "refuse",
+  "spanish": "negar"
+ },
+ {
+  "lesson": 39,
+  "rank": 776,
+  "english": "subject (n)",
+  "spanish": "tema"
+ },
+ {
+  "lesson": 39,
+  "rank": 777,
+  "english": "supply",
+  "spanish": "suministro"
+ },
+ {
+  "lesson": 39,
+  "rank": 778,
+  "english": "taste",
+  "spanish": "gusto"
+ },
+ {
+  "lesson": 39,
+  "rank": 779,
+  "english": "usually",
+  "spanish": "generalmente"
+ },
+ {
+  "lesson": 39,
+  "rank": 780,
+  "english": "vegetable",
+  "spanish": "vegetal"
+ },
+ {
+  "lesson": 40,
+  "rank": 781,
+  "english": "arrange",
+  "spanish": "organizar"
+ },
+ {
+  "lesson": 40,
+  "rank": 782,
+  "english": "below",
+  "spanish": "abajo"
+ },
+ {
+  "lesson": 40,
+  "rank": 783,
+  "english": "cigarette",
+  "spanish": "cigarrillo"
+ },
+ {
+  "lesson": 40,
+  "rank": 784,
+  "english": "cottage",
+  "spanish": "cabaña"
+ },
+ {
+  "lesson": 40,
+  "rank": 785,
+  "english": "department",
+  "spanish": "Departamento"
+ },
+ {
+  "lesson": 40,
+  "rank": 786,
+  "english": "earn",
+  "spanish": "ganar"
+ },
+ {
+  "lesson": 40,
+  "rank": 787,
+  "english": "front",
+  "spanish": "frente"
+ },
+ {
+  "lesson": 40,
+  "rank": 788,
+  "english": "gentle",
+  "spanish": "amable"
+ },
+ {
+  "lesson": 40,
+  "rank": 789,
+  "english": "hat",
+  "spanish": "sombrero"
+ },
+ {
+  "lesson": 40,
+  "rank": 790,
+  "english": "instrument",
+  "spanish": "instrumento"
+ },
+ {
+  "lesson": 40,
+  "rank": 791,
+  "english": "machine",
+  "spanish": "máquina"
+ },
+ {
+  "lesson": 40,
+  "rank": 792,
+  "english": "newspaper",
+  "spanish": "periódico"
+ },
+ {
+  "lesson": 40,
+  "rank": 793,
+  "english": "parcel",
+  "spanish": "paquete o empaquetar"
+ },
+ {
+  "lesson": 40,
+  "rank": 794,
+  "english": "religion",
+  "spanish": "religión"
+ },
+ {
+  "lesson": 40,
+  "rank": 795,
+  "english": "repair",
+  "spanish": "reparar"
+ },
+ {
+  "lesson": 40,
+  "rank": 796,
+  "english": "serve",
+  "spanish": "servir"
+ },
+ {
+  "lesson": 40,
+  "rank": 797,
+  "english": "shoulder",
+  "spanish": "hombro"
+ },
+ {
+  "lesson": 40,
+  "rank": 798,
+  "english": "trip",
+  "spanish": "viaje"
+ },
+ {
+  "lesson": 40,
+  "rank": 799,
+  "english": "village",
+  "spanish": "pueblo"
+ },
+ {
+  "lesson": 40,
+  "rank": 800,
+  "english": "wall",
+  "spanish": "pared"
+ },
+ {
+  "lesson": 41,
+  "rank": 801,
+  "english": "arrive",
+  "spanish": "llegar"
+ },
+ {
+  "lesson": 41,
+  "rank": 802,
+  "english": "born",
+  "spanish": "nacido"
+ },
+ {
+  "lesson": 41,
+  "rank": 803,
+  "english": "clothes",
+  "spanish": "ropa"
+ },
+ {
+  "lesson": 41,
+  "rank": 804,
+  "english": "correct",
+  "spanish": "correcto"
+ },
+ {
+  "lesson": 41,
+  "rank": 805,
+  "english": "double",
+  "spanish": "doble"
+ },
+ {
+  "lesson": 41,
+  "rank": 806,
+  "english": "English",
+  "spanish": "Inglés"
+ },
+ {
+  "lesson": 41,
+  "rank": 807,
+  "english": "forget",
+  "spanish": "olvidar"
+ },
+ {
+  "lesson": 41,
+  "rank": 808,
+  "english": "goal",
+  "spanish": "objetivo"
+ },
+ {
+  "lesson": 41,
+  "rank": 809,
+  "english": "hate",
+  "spanish": "odio"
+ },
+ {
+  "lesson": 41,
+  "rank": 810,
+  "english": "kill",
+  "spanish": "matar"
+ },
+ {
+  "lesson": 41,
+  "rank": 811,
+  "english": "last",
+  "spanish": "último"
+ },
+ {
+  "lesson": 41,
+  "rank": 812,
+  "english": "main",
+  "spanish": "principal"
+ },
+ {
+  "lesson": 41,
+  "rank": 813,
+  "english": "pair",
+  "spanish": "par"
+ },
+ {
+  "lesson": 41,
+  "rank": 814,
+  "english": "promise",
+  "spanish": "promesa"
+ },
+ {
+  "lesson": 41,
+  "rank": 815,
+  "english": "regular",
+  "spanish": "regular"
+ },
+ {
+  "lesson": 41,
+  "rank": 816,
+  "english": "somewhere",
+  "spanish": "algun lado"
+ },
+ {
+  "lesson": 41,
+  "rank": 817,
+  "english": "space",
+  "spanish": "espacio"
+ },
+ {
+  "lesson": 41,
+  "rank": 818,
+  "english": "these",
+  "spanish": "estas"
+ },
+ {
+  "lesson": 41,
+  "rank": 819,
+  "english": "useful",
+  "spanish": "útil"
+ },
+ {
+  "lesson": 41,
+  "rank": 820,
+  "english": "without",
+  "spanish": "sin"
+ },
+ {
+  "lesson": 42,
+  "rank": 821,
+  "english": "animal",
+  "spanish": "animal"
+ },
+ {
+  "lesson": 42,
+  "rank": 822,
+  "english": "beer",
+  "spanish": "cerveza"
+ },
+ {
+  "lesson": 42,
+  "rank": 823,
+  "english": "calm",
+  "spanish": "calma"
+ },
+ {
+  "lesson": 42,
+  "rank": 824,
+  "english": "copy",
+  "spanish": "Copiar"
+ },
+ {
+  "lesson": 42,
+  "rank": 825,
+  "english": "dish",
+  "spanish": "plato"
+ },
+ {
+  "lesson": 42,
+  "rank": 826,
+  "english": "express",
+  "spanish": "Rápido"
+ },
+ {
+  "lesson": 42,
+  "rank": 827,
+  "english": "foreign",
+  "spanish": "exterior"
+ },
+ {
+  "lesson": 42,
+  "rank": 828,
+  "english": "guess",
+  "spanish": "adivinar"
+ },
+ {
+  "lesson": 42,
+  "rank": 829,
+  "english": "husband",
+  "spanish": "marido"
+ },
+ {
+  "lesson": 42,
+  "rank": 830,
+  "english": "lie",
+  "spanish": "mentira"
+ },
+ {
+  "lesson": 42,
+  "rank": 831,
+  "english": "mine",
+  "spanish": "mía"
+ },
+ {
+  "lesson": 42,
+  "rank": 832,
+  "english": "opinion",
+  "spanish": "opinión"
+ },
+ {
+  "lesson": 42,
+  "rank": 833,
+  "english": "passenger",
+  "spanish": "pasajero"
+ },
+ {
+  "lesson": 42,
+  "rank": 834,
+  "english": "press",
+  "spanish": "prensa"
+ },
+ {
+  "lesson": 42,
+  "rank": 835,
+  "english": "rule",
+  "spanish": "regla"
+ },
+ {
+  "lesson": 42,
+  "rank": 836,
+  "english": "sign",
+  "spanish": "firmar"
+ },
+ {
+  "lesson": 42,
+  "rank": 837,
+  "english": "support",
+  "spanish": "apoyo"
+ },
+ {
+  "lesson": 42,
+  "rank": 838,
+  "english": "those",
+  "spanish": "aquellos"
+ },
+ {
+  "lesson": 42,
+  "rank": 839,
+  "english": "wonderful",
+  "spanish": "maravilloso"
+ },
+ {
+  "lesson": 42,
+  "rank": 840,
+  "english": "year",
+  "spanish": "año"
+ },
+ {
+  "lesson": 43,
+  "rank": 841,
+  "english": "afraid",
+  "spanish": "temeroso"
+ },
+ {
+  "lesson": 43,
+  "rank": 842,
+  "english": "board",
+  "spanish": "tablero"
+ },
+ {
+  "lesson": 43,
+  "rank": 843,
+  "english": "circle",
+  "spanish": "circulo"
+ },
+ {
+  "lesson": 43,
+  "rank": 844,
+  "english": "count",
+  "spanish": "contar"
+ },
+ {
+  "lesson": 43,
+  "rank": 845,
+  "english": "death",
+  "spanish": "muerte"
+ },
+ {
+  "lesson": 43,
+  "rank": 846,
+  "english": "discover",
+  "spanish": "descubrir"
+ },
+ {
+  "lesson": 43,
+  "rank": 847,
+  "english": "funny",
+  "spanish": "gracioso"
+ },
+ {
+  "lesson": 43,
+  "rank": 848,
+  "english": "guest",
+  "spanish": "invitado"
+ },
+ {
+  "lesson": 43,
+  "rank": 849,
+  "english": "horse",
+  "spanish": "caballo"
+ },
+ {
+  "lesson": 43,
+  "rank": 850,
+  "english": "lake",
+  "spanish": "lago"
+ },
+ {
+  "lesson": 43,
+  "rank": 851,
+  "english": "modern",
+  "spanish": "moderno"
+ },
+ {
+  "lesson": 43,
+  "rank": 852,
+  "english": "necessary",
+  "spanish": "necesario"
+ },
+ {
+  "lesson": 43,
+  "rank": 853,
+  "english": "plenty",
+  "spanish": "mucho"
+ },
+ {
+  "lesson": 43,
+  "rank": 854,
+  "english": "profit",
+  "spanish": "lucro"
+ },
+ {
+  "lesson": 43,
+  "rank": 855,
+  "english": "reduce",
+  "spanish": "reducir"
+ },
+ {
+  "lesson": 43,
+  "rank": 856,
+  "english": "share",
+  "spanish": "compartir"
+ },
+ {
+  "lesson": 43,
+  "rank": 857,
+  "english": "steal",
+  "spanish": "robar"
+ },
+ {
+  "lesson": 43,
+  "rank": 858,
+  "english": "trust",
+  "spanish": "confiar"
+ },
+ {
+  "lesson": 43,
+  "rank": 859,
+  "english": "wish",
+  "spanish": "deseo"
+ },
+ {
+  "lesson": 43,
+  "rank": 860,
+  "english": "young",
+  "spanish": "joven"
+ },
+ {
+  "lesson": 44,
+  "rank": 861,
+  "english": "admire",
+  "spanish": "admirar"
+ },
+ {
+  "lesson": 44,
+  "rank": 862,
+  "english": "allow",
+  "spanish": "permitir"
+ },
+ {
+  "lesson": 44,
+  "rank": 863,
+  "english": "battle",
+  "spanish": "batalla"
+ },
+ {
+  "lesson": 44,
+  "rank": 864,
+  "english": "climb",
+  "spanish": "escalada"
+ },
+ {
+  "lesson": 44,
+  "rank": 865,
+  "english": "complete",
+  "spanish": "completar"
+ },
+ {
+  "lesson": 44,
+  "rank": 866,
+  "english": "divide",
+  "spanish": "dividir"
+ },
+ {
+  "lesson": 44,
+  "rank": 867,
+  "english": "effort",
+  "spanish": "esfuerzo"
+ },
+ {
+  "lesson": 44,
+  "rank": 868,
+  "english": "fresh",
+  "spanish": "Fresco"
+ },
+ {
+  "lesson": 44,
+  "rank": 869,
+  "english": "hole",
+  "spanish": "agujero"
+ },
+ {
+  "lesson": 44,
+  "rank": 870,
+  "english": "indeed",
+  "spanish": "en efecto"
+ },
+ {
+  "lesson": 44,
+  "rank": 871,
+  "english": "marriage",
+  "spanish": "matrimonio"
+ },
+ {
+  "lesson": 44,
+  "rank": 872,
+  "english": "outside",
+  "spanish": "fuera de"
+ },
+ {
+  "lesson": 44,
+  "rank": 873,
+  "english": "pleasant",
+  "spanish": "agradable"
+ },
+ {
+  "lesson": 44,
+  "rank": 874,
+  "english": "point",
+  "spanish": "punto"
+ },
+ {
+  "lesson": 44,
+  "rank": 875,
+  "english": "recent",
+  "spanish": "reciente"
+ },
+ {
+  "lesson": 44,
+  "rank": 876,
+  "english": "secretary",
+  "spanish": "secretario"
+ },
+ {
+  "lesson": 44,
+  "rank": 877,
+  "english": "sing",
+  "spanish": "canta"
+ },
+ {
+  "lesson": 44,
+  "rank": 878,
+  "english": "soft",
+  "spanish": "suave"
+ },
+ {
+  "lesson": 44,
+  "rank": 879,
+  "english": "third",
+  "spanish": "tercero"
+ },
+ {
+  "lesson": 44,
+  "rank": 880,
+  "english": "various",
+  "spanish": "varios"
+ },
+ {
+  "lesson": 45,
+  "rank": 881,
+  "english": "adventure",
+  "spanish": "aventuras"
+ },
+ {
+  "lesson": 45,
+  "rank": 882,
+  "english": "although",
+  "spanish": "a pesar de que"
+ },
+ {
+  "lesson": 45,
+  "rank": 883,
+  "english": "bottom",
+  "spanish": "fondo"
+ },
+ {
+  "lesson": 45,
+  "rank": 884,
+  "english": "coin",
+  "spanish": "moneda"
+ },
+ {
+  "lesson": 45,
+  "rank": 885,
+  "english": "comfort",
+  "spanish": "comodidad"
+ },
+ {
+  "lesson": 45,
+  "rank": 886,
+  "english": "drop",
+  "spanish": "soltar"
+ },
+ {
+  "lesson": 45,
+  "rank": 887,
+  "english": "equal",
+  "spanish": "igual"
+ },
+ {
+  "lesson": 45,
+  "rank": 888,
+  "english": "gun",
+  "spanish": "pistola"
+ },
+ {
+  "lesson": 45,
+  "rank": 889,
+  "english": "intelligent",
+  "spanish": "inteligente"
+ },
+ {
+  "lesson": 45,
+  "rank": 890,
+  "english": "join",
+  "spanish": "unirse"
+ },
+ {
+  "lesson": 45,
+  "rank": 891,
+  "english": "laugh",
+  "spanish": "risa"
+ },
+ {
+  "lesson": 45,
+  "rank": 892,
+  "english": "middle",
+  "spanish": "medio"
+ },
+ {
+  "lesson": 45,
+  "rank": 893,
+  "english": "perform",
+  "spanish": "realizar"
+ },
+ {
+  "lesson": 45,
+  "rank": 894,
+  "english": "plain",
+  "spanish": "llanura"
+ },
+ {
+  "lesson": 45,
+  "rank": 895,
+  "english": "row",
+  "spanish": "fila"
+ },
+ {
+  "lesson": 45,
+  "rank": 896,
+  "english": "soldier",
+  "spanish": "soldado"
+ },
+ {
+  "lesson": 45,
+  "rank": 897,
+  "english": "surface",
+  "spanish": "superficie"
+ },
+ {
+  "lesson": 45,
+  "rank": 898,
+  "english": "thick",
+  "spanish": "grueso"
+ },
+ {
+  "lesson": 45,
+  "rank": 899,
+  "english": "until",
+  "spanish": "hasta"
+ },
+ {
+  "lesson": 45,
+  "rank": 900,
+  "english": "wild",
+  "spanish": "salvaje"
+ },
+ {
+  "lesson": 46,
+  "rank": 901,
+  "english": "attempt",
+  "spanish": "intento"
+ },
+ {
+  "lesson": 46,
+  "rank": 902,
+  "english": "bill",
+  "spanish": "cuenta"
+ },
+ {
+  "lesson": 46,
+  "rank": 903,
+  "english": "breathe",
+  "spanish": "respirar"
+ },
+ {
+  "lesson": 46,
+  "rank": 904,
+  "english": "cook",
+  "spanish": "cocinar"
+ },
+ {
+  "lesson": 46,
+  "rank": 905,
+  "english": "defend",
+  "spanish": "defender"
+ },
+ {
+  "lesson": 46,
+  "rank": 906,
+  "english": "fat",
+  "spanish": "grasa"
+ },
+ {
+  "lesson": 46,
+  "rank": 907,
+  "english": "grey",
+  "spanish": "gris"
+ },
+ {
+  "lesson": 46,
+  "rank": 908,
+  "english": "hot",
+  "spanish": "caliente"
+ },
+ {
+  "lesson": 46,
+  "rank": 909,
+  "english": "character",
+  "spanish": "personaje"
+ },
+ {
+  "lesson": 46,
+  "rank": 910,
+  "english": "import",
+  "spanish": "importar"
+ },
+ {
+  "lesson": 46,
+  "rank": 911,
+  "english": "lose",
+  "spanish": "perder"
+ },
+ {
+  "lesson": 46,
+  "rank": 912,
+  "english": "mountain",
+  "spanish": "montaña"
+ },
+ {
+  "lesson": 46,
+  "rank": 913,
+  "english": "operation",
+  "spanish": "operación"
+ },
+ {
+  "lesson": 46,
+  "rank": 914,
+  "english": "prize",
+  "spanish": "premio"
+ },
+ {
+  "lesson": 46,
+  "rank": 915,
+  "english": "risk",
+  "spanish": "riesgo"
+ },
+ {
+  "lesson": 46,
+  "rank": 916,
+  "english": "safe",
+  "spanish": "seguro"
+ },
+ {
+  "lesson": 46,
+  "rank": 917,
+  "english": "suddenly",
+  "spanish": "repentinamente"
+ },
+ {
+  "lesson": 46,
+  "rank": 918,
+  "english": "suit",
+  "spanish": "traje"
+ },
+ {
+  "lesson": 46,
+  "rank": 919,
+  "english": "type",
+  "spanish": "tipo"
+ },
+ {
+  "lesson": 46,
+  "rank": 920,
+  "english": "wood",
+  "spanish": "madera"
+ },
+ {
+  "lesson": 47,
+  "rank": 921,
+  "english": "area",
+  "spanish": "zona"
+ },
+ {
+  "lesson": 47,
+  "rank": 922,
+  "english": "asleep",
+  "spanish": "dormido"
+ },
+ {
+  "lesson": 47,
+  "rank": 923,
+  "english": "bath",
+  "spanish": "bañera"
+ },
+ {
+  "lesson": 47,
+  "rank": 924,
+  "english": "careless",
+  "spanish": "descuidado"
+ },
+ {
+  "lesson": 47,
+  "rank": 925,
+  "english": "delay",
+  "spanish": "retrasar"
+ },
+ {
+  "lesson": 47,
+  "rank": 926,
+  "english": "event",
+  "spanish": "evento"
+ },
+ {
+  "lesson": 47,
+  "rank": 927,
+  "english": "foot",
+  "spanish": "pie"
+ },
+ {
+  "lesson": 47,
+  "rank": 928,
+  "english": "hide",
+  "spanish": "esconder"
+ },
+ {
+  "lesson": 47,
+  "rank": 929,
+  "english": "chain",
+  "spanish": "cadena"
+ },
+ {
+  "lesson": 47,
+  "rank": 930,
+  "english": "international",
+  "spanish": "internacional"
+ },
+ {
+  "lesson": 47,
+  "rank": 931,
+  "english": "match",
+  "spanish": "partido"
+ },
+ {
+  "lesson": 47,
+  "rank": 932,
+  "english": "nervous",
+  "spanish": "nervioso"
+ },
+ {
+  "lesson": 47,
+  "rank": 933,
+  "english": "pity",
+  "spanish": "lástima"
+ },
+ {
+  "lesson": 47,
+  "rank": 934,
+  "english": "prove",
+  "spanish": "probar"
+ },
+ {
+  "lesson": 47,
+  "rank": 935,
+  "english": "raise",
+  "spanish": "aumento"
+ },
+ {
+  "lesson": 47,
+  "rank": 936,
+  "english": "shut",
+  "spanish": "cerrar"
+ },
+ {
+  "lesson": 47,
+  "rank": 937,
+  "english": "smell",
+  "spanish": "oler"
+ },
+ {
+  "lesson": 47,
+  "rank": 938,
+  "english": "straight",
+  "spanish": "Derecho"
+ },
+ {
+  "lesson": 47,
+  "rank": 939,
+  "english": "trade",
+  "spanish": "comercio"
+ },
+ {
+  "lesson": 47,
+  "rank": 940,
+  "english": "variety",
+  "spanish": "variedad"
+ },
+ {
+  "lesson": 48,
+  "rank": 941,
+  "english": "admit",
+  "spanish": "admitir"
+ },
+ {
+  "lesson": 48,
+  "rank": 942,
+  "english": "attend",
+  "spanish": "asistir"
+ },
+ {
+  "lesson": 48,
+  "rank": 943,
+  "english": "branch",
+  "spanish": "rama"
+ },
+ {
+  "lesson": 48,
+  "rank": 944,
+  "english": "coal",
+  "spanish": "carbón"
+ },
+ {
+  "lesson": 48,
+  "rank": 945,
+  "english": "consist",
+  "spanish": "consistir"
+ },
+ {
+  "lesson": 48,
+  "rank": 946,
+  "english": "declare",
+  "spanish": "declarar"
+ },
+ {
+  "lesson": 48,
+  "rank": 947,
+  "english": "exact",
+  "spanish": "exacto"
+ },
+ {
+  "lesson": 48,
+  "rank": 948,
+  "english": "farmer",
+  "spanish": "granjero"
+ },
+ {
+  "lesson": 48,
+  "rank": 949,
+  "english": "instead",
+  "spanish": "en lugar"
+ },
+ {
+  "lesson": 48,
+  "rank": 950,
+  "english": "jacket",
+  "spanish": "chaqueta"
+ },
+ {
+  "lesson": 48,
+  "rank": 951,
+  "english": "leg",
+  "spanish": "pierna"
+ },
+ {
+  "lesson": 48,
+  "rank": 952,
+  "english": "metal",
+  "spanish": "metal"
+ },
+ {
+  "lesson": 48,
+  "rank": 953,
+  "english": "opposite",
+  "spanish": "opuesto"
+ },
+ {
+  "lesson": 48,
+  "rank": 954,
+  "english": "pound",
+  "spanish": "libra"
+ },
+ {
+  "lesson": 48,
+  "rank": 955,
+  "english": "roll",
+  "spanish": "rodar"
+ },
+ {
+  "lesson": 48,
+  "rank": 956,
+  "english": "score",
+  "spanish": "Puntuación"
+ },
+ {
+  "lesson": 48,
+  "rank": 957,
+  "english": "shoot",
+  "spanish": "disparar"
+ },
+ {
+  "lesson": 48,
+  "rank": 958,
+  "english": "speech",
+  "spanish": "habla"
+ },
+ {
+  "lesson": 48,
+  "rank": 959,
+  "english": "toilet",
+  "spanish": "baño"
+ },
+ {
+  "lesson": 48,
+  "rank": 960,
+  "english": "whose",
+  "spanish": "cuyo"
+ },
+ {
+  "lesson": 49,
+  "rank": 961,
+  "english": "attitude",
+  "spanish": "actitud"
+ },
+ {
+  "lesson": 49,
+  "rank": 962,
+  "english": "brave",
+  "spanish": "valiente"
+ },
+ {
+  "lesson": 49,
+  "rank": 963,
+  "english": "contain",
+  "spanish": "Contiene"
+ },
+ {
+  "lesson": 49,
+  "rank": 964,
+  "english": "doubt",
+  "spanish": "duda"
+ },
+ {
+  "lesson": 49,
+  "rank": 965,
+  "english": "experience",
+  "spanish": "experiencia"
+ },
+ {
+  "lesson": 49,
+  "rank": 966,
+  "english": "flat",
+  "spanish": "plano"
+ },
+ {
+  "lesson": 49,
+  "rank": 967,
+  "english": "guard",
+  "spanish": "Guardia"
+ },
+ {
+  "lesson": 49,
+  "rank": 968,
+  "english": "heavy",
+  "spanish": "pesado"
+ },
+ {
+  "lesson": 49,
+  "rank": 969,
+  "english": "charge",
+  "spanish": "cargar"
+ },
+ {
+  "lesson": 49,
+  "rank": 970,
+  "english": "iron",
+  "spanish": "hierro"
+ },
+ {
+  "lesson": 49,
+  "rank": 971,
+  "english": "medicine",
+  "spanish": "medicamento"
+ },
+ {
+  "lesson": 49,
+  "rank": 972,
+  "english": "noise",
+  "spanish": "ruido"
+ },
+ {
+  "lesson": 49,
+  "rank": 973,
+  "english": "politics",
+  "spanish": "política"
+ },
+ {
+  "lesson": 49,
+  "rank": 974,
+  "english": "pour",
+  "spanish": "verter"
+ },
+ {
+  "lesson": 49,
+  "rank": 975,
+  "english": "rush",
+  "spanish": "prisa"
+ },
+ {
+  "lesson": 49,
+  "rank": 976,
+  "english": "smooth",
+  "spanish": "suave"
+ },
+ {
+  "lesson": 49,
+  "rank": 977,
+  "english": "spread",
+  "spanish": "propagar"
+ },
+ {
+  "lesson": 49,
+  "rank": 978,
+  "english": "suggest",
+  "spanish": "sugerir"
+ },
+ {
+  "lesson": 49,
+  "rank": 979,
+  "english": "trouble",
+  "spanish": "problema"
+ },
+ {
+  "lesson": 49,
+  "rank": 980,
+  "english": "west",
+  "spanish": "Oeste"
+ },
+ {
+  "lesson": 50,
+  "rank": 981,
+  "english": "average",
+  "spanish": "promedio"
+ },
+ {
+  "lesson": 50,
+  "rank": 982,
+  "english": "belong",
+  "spanish": "pertenecer a"
+ },
+ {
+  "lesson": 50,
+  "rank": 983,
+  "english": "certainly",
+  "spanish": "ciertamente"
+ },
+ {
+  "lesson": 50,
+  "rank": 984,
+  "english": "crime",
+  "spanish": "crimen"
+ },
+ {
+  "lesson": 50,
+  "rank": 985,
+  "english": "duty",
+  "spanish": "deber"
+ },
+ {
+  "lesson": 50,
+  "rank": 986,
+  "english": "either",
+  "spanish": "ya sea"
+ },
+ {
+  "lesson": 50,
+  "rank": 987,
+  "english": "fail",
+  "spanish": "fallar"
+ },
+ {
+  "lesson": 50,
+  "rank": 988,
+  "english": "health",
+  "spanish": "salud"
+ },
+ {
+  "lesson": 50,
+  "rank": 989,
+  "english": "influence",
+  "spanish": "influencia"
+ },
+ {
+  "lesson": 50,
+  "rank": 990,
+  "english": "leader",
+  "spanish": "líder"
+ },
+ {
+  "lesson": 50,
+  "rank": 991,
+  "english": "measure",
+  "spanish": "medida"
+ },
+ {
+  "lesson": 50,
+  "rank": 992,
+  "english": "offer",
+  "spanish": "oferta"
+ },
+ {
+  "lesson": 50,
+  "rank": 993,
+  "english": "pile",
+  "spanish": "pila"
+ },
+ {
+  "lesson": 50,
+  "rank": 994,
+  "english": "regard",
+  "spanish": "considerar"
+ },
+ {
+  "lesson": 50,
+  "rank": 995,
+  "english": "rough",
+  "spanish": "áspero"
+ },
+ {
+  "lesson": 50,
+  "rank": 996,
+  "english": "series",
+  "spanish": "serie"
+ },
+ {
+  "lesson": 50,
+  "rank": 997,
+  "english": "spoil",
+  "spanish": "mimar"
+ },
+ {
+  "lesson": 50,
+  "rank": 998,
+  "english": "spot",
+  "spanish": "Mancha"
+ },
+ {
+  "lesson": 50,
+  "rank": 999,
+  "english": "thin",
+  "spanish": "Delgado"
+ },
+ {
+  "lesson": 50,
+  "rank": 1000,
+  "english": "vote",
+  "spanish": "votar"
+ }
+]
