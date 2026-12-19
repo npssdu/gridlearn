@@ -1,4 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Necesario en la versión de release para conectarse a Supabase (cuentas y datos). -->
+    <uses-permission android:name="android.permission.INTERNET"/>
     <application
         android:label="GridLearn"
         android:name="${applicationName}"
